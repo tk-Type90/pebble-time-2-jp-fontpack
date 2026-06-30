@@ -1,61 +1,125 @@
 #!/usr/bin/env python3
 """Generate a CJK extension .pbf for a Pebble language pack slot.
 
-Drives the (CLI-less) `Font` class from PebbleOS tools/font/fontgen.py. The
-glyphs are anchored at baseline = max_height (the fontgen default: offset_top =
-max_height - bitmap_top). This is the whole point of the fix: PebbleOS pairs the
-base Raster Gothic with this extension and shifts the extension glyph DOWN by
-(font_info.max_height - extension.max_height) to align baselines. The stock Kuro
-pack baked an extra vertical offset into the glyphs, which fights that firmware
-correction and produces the jagged ("がたがた") mixed lines. Emitting standard
-baseline=max_height glyphs lets the firmware align them cleanly.
+Drives the (CLI-less) `Font` class from PebbleOS tools/font/fontgen.py. Glyphs are
+anchored at baseline = max_height (fontgen default: offset_top = max_height -
+bitmap_top), so PebbleOS lines them up with the base Raster Gothic automatically.
 
-Latin is intentionally NOT included: the base Gothic already supplies it, so the
-user's preferred condensed Latin is preserved automatically.
+With `--fallback-ttf`, any target codepoint the primary font lacks is rendered
+from the fallback font (BIZ UDPGothic, full JIS coverage) at the SAME max_height,
+then merged into one .pbf (primary wins). This gives every pack full coverage even
+when the primary (e.g. M PLUS 1) is missing rarer kanji.
+
+Latin is never included: the base Gothic supplies it, so the preferred condensed
+Latin is preserved.
 """
 import argparse
+import json
 import os
+import shutil
 import sys
+import tempfile
 
-# Import the Font class from the PebbleOS submodule.
 _FONTGEN_DIR = os.path.join(
     os.path.dirname(__file__), "..", "vendor", "PebbleOS", "tools", "font"
 )
 sys.path.insert(0, os.path.abspath(_FONTGEN_DIR))
+import freetype  # noqa: E402
 from fontgen import Font, MAX_GLYPHS_EXTENDED  # noqa: E402
+from pbf_extract import extract_pbf  # noqa: E402
+from pbf_repack import build_pbf  # noqa: E402
+
+
+REF_KANJI = 0x56FD  # 国: fills the em; its ink below the baseline = the CJK descent
+
+
+def _descent(ttf, height):
+    """Pixels a full kanji drops below the baseline at this size (the font's CJK
+    descent). We shift glyphs up by this so kanji sit ON the Latin baseline rather
+    than dipping below it (which makes mixed-line Latin look like it floats up)."""
+    f = freetype.Face(ttf)
+    f.set_pixel_sizes(0, height)
+    f.load_glyph(f.get_char_index(REF_KANJI),
+                 freetype.FT_LOAD_RENDER | freetype.FT_LOAD_TARGET_MONO)
+    return max(0, f.glyph.bitmap.rows - f.glyph.bitmap_top)
+
+
+def _gen(ttf, height, codepoints, out, max_glyph_size, legacy, voffset):
+    """Generate a .pbf from one font, shifting all glyphs up by `voffset` px."""
+    font = Font(ttf, height, MAX_GLYPHS_EXTENDED, max_glyph_size, legacy)
+    font.codepoints = set(int(c) for c in codepoints)
+    font.max_height = height - voffset  # reduces each glyph's offset_top by voffset
+    font.build_tables()
+    font.max_height = height  # header keeps the true height (firmware baseline shift unchanged)
+    with open(out, "wb") as f:
+        f.write(font.bitstring())
+    return font.number_of_glyphs
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--ttf", required=True, help="source TTF (e.g. BIZ UDPGothic)")
+    ap.add_argument("--ttf", required=True, help="primary TTF")
     ap.add_argument("--height", type=int, required=True, help="max_height in px")
     ap.add_argument("--codepoints", required=True, help="codepoints json")
     ap.add_argument("--out", required=True, help="output .pbf path")
+    ap.add_argument("--fallback-ttf", help="fill codepoints the primary lacks")
     ap.add_argument("--max-glyph-size", type=int, default=256)
-    ap.add_argument(
-        "--legacy",
-        action="store_true",
-        help="use the antialiased-then-thresholded raster path (matches GOTHIC's "
-        "compatibility:2.7). Default is hinted 1-bit mono, usually crisper for CJK.",
-    )
+    ap.add_argument("--legacy", action="store_true")
+    ap.add_argument("--voffset", type=int, default=None,
+                    help="shift glyphs up N px so kanji sit on the Latin baseline "
+                         "(default: auto = the font's CJK descent)")
     args = ap.parse_args()
 
-    font = Font(
-        args.ttf, args.height, MAX_GLYPHS_EXTENDED, args.max_glyph_size, args.legacy
-    )
-    font.set_codepoint_list(args.codepoints)
-    # set_codepoint_list stores a list; membership is tested per glyph during the
-    # full charmap walk, so use a set to keep build_tables fast.
-    font.codepoints = set(font.codepoints)
-    font.build_tables()
+    target = [int(c) for c in json.load(open(args.codepoints))["codepoints"]]
+    voff = args.voffset if args.voffset is not None else _descent(args.ttf, args.height)
 
-    data = font.bitstring()
-    with open(args.out, "wb") as f:
-        f.write(data)
-    print(
-        f"wrote {args.out}: height={args.height} glyphs={font.number_of_glyphs} "
-        f"bytes={len(data)}"
-    )
+    if not args.fallback_ttf:
+        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, voff)
+        print(f"wrote {args.out}: height={args.height} voffset={voff} glyphs={n}")
+        return
+
+    # primary lacks which target codepoints?
+    pf = freetype.Face(args.ttf)
+    missing = [c for c in target if pf.get_char_index(c) == 0]
+
+    if not missing:
+        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, voff)
+        print(f"wrote {args.out}: height={args.height} voffset={voff} glyphs={n} (fallback unused)")
+        return
+
+    tmp = tempfile.mkdtemp(prefix="jpfb_")
+    try:
+        pri = os.path.join(tmp, "primary.pbf")
+        fb = os.path.join(tmp, "fallback.pbf")
+        _gen(args.ttf, args.height, target, pri, args.max_glyph_size, args.legacy, voff)
+        _gen(args.fallback_ttf, args.height, missing, fb, args.max_glyph_size, args.legacy, voff)
+
+        pm = extract_pbf(pri, os.path.join(tmp, "p"))
+        fm = extract_pbf(fb, os.path.join(tmp, "f"))
+
+        merged_dir = os.path.join(tmp, "m")
+        os.makedirs(os.path.join(merged_dir, "glyphs"), exist_ok=True)
+        for d in ("p", "f"):
+            gdir = os.path.join(tmp, d, "glyphs")
+            if os.path.isdir(gdir):
+                for png in os.listdir(gdir):
+                    shutil.copy(os.path.join(gdir, png), os.path.join(merged_dir, "glyphs", png))
+
+        # primary wins on any overlap (e.g. the wildcard glyph both add)
+        have = {g["codepoint"] for g in pm["glyphs"]}
+        glyphs = pm["glyphs"] + [g for g in fm["glyphs"] if g["codepoint"] not in have]
+        glyphs.sort(key=lambda g: g["codepoint"])
+
+        merged = dict(pm)
+        merged["glyphs"] = glyphs
+        merged["_manifest_path"] = os.path.join(merged_dir, "font.json")
+        build_pbf(merged, args.out)
+        print(
+            f"wrote {args.out}: height={args.height} glyphs={len(glyphs)} "
+            f"(primary {len(pm['glyphs'])} + fallback {len(glyphs) - len(pm['glyphs'])})"
+        )
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
 
 
 if __name__ == "__main__":

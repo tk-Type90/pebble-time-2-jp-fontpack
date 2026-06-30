@@ -25,6 +25,7 @@ HEADER = (
     'msgstr ""\n'
     '"Project-Id-Version: 1\\n"\n'
     '"Language: ja_JP\\n"\n'
+    '"Name: Japanese\\n"\n'  # shown as the pack name on the watch; build_pack.sh sets it per font
     '"PO-Revision-Date: \\n"\n'
     '"Last-Translator: \\n"\n'
     '"Language-Team: Japanese\\n"\n'

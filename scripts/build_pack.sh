@@ -1,65 +1,80 @@
 #!/usr/bin/env bash
-# Build a baseline-fixed Japanese language pack (.pbl) for Pebble Time 2 (obelix).
+# Build baseline-fixed Japanese language packs (.pbl) for Pebble Time 2 (obelix).
 #
-# The pack is assembled from scratch (19 slots, like the stock layout):
-#   000        = our own .mo (built from lang/ja_JP/tintin.po; English by default)
-#   001..008   = BIZ UDPGothic CJK extensions, generated at baseline=max_height so
-#                they sit on the firmware's baseline (no baked offset = no jagged
-#                "がたがた" mixed lines). Pairs share a font, like the stock pack.
-#   009..018   = empty (unused slots)
-# Latin is never included: it always comes from the watch's base Raster Gothic, so
-# the preferred condensed look is kept. Packing uses PebbleOS's own pbpack tool.
+# One .pbl per font (build/japanese-<slug>.pbl), assembled from scratch (19 slots):
+#   000      = our .mo (English UI; header "Name:" = font name, shown on the watch)
+#   001..008 = CJK extensions. Bold slots (002/004/006/008) use the font's Bold
+#              weight; regular slots use Medium/Regular. Rendered slightly larger
+#              than the Latin so Japanese reads a touch bigger than English, at
+#              baseline=max_height so PebbleOS aligns it with the base Raster Gothic.
+#   009..018 = empty
+# Any codepoint the primary font lacks is filled from BIZ UDPGothic (full JIS).
+# Latin is never included (it comes from the watch's base Gothic).
+#
+# Usage: build_pack.sh            # build all fonts
+#        build_pack.sh <slug>     # build one (bizudpgothic|mplus|zenmarugothic|hachimarupop)
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT"
-
 VENV="$ROOT/.venv/bin/python"
-TTF="$ROOT/vendor/morisawa-biz-ud-gothic/fonts/ttf/BIZUDPGothic-Regular.ttf"
 CODEPOINTS="$ROOT/codepoints/jp_codepoints.json"
 PO="$ROOT/lang/ja_JP/tintin.po"
 
-WORK="$ROOT/build/work"
-OUT="$ROOT/build/japanese-custom.pbl"
+BIZ_DIR="$ROOT/fonts/morisawa-biz-ud-gothic/fonts/ttf"
+FALLBACK_REG="$BIZ_DIR/BIZUDPGothic-Regular.ttf"
+FALLBACK_BOLD="$BIZ_DIR/BIZUDPGothic-Bold.ttf"
 
-# slot -> max_height. Pairs share a font, exactly like the stock pack.
-declare -A SLOT_HEIGHT=(
-  [001]=12 [002]=12   # GOTHIC_14 / _BOLD class
-  [003]=14 [004]=14   # GOTHIC_18 class
-  [005]=17 [006]=17   # GOTHIC_24 / _BOLD class
-  [007]=20 [008]=20   # GOTHIC_28 / _BOLD class
+# slot -> weight / CJK render height (tunable: 日本語を英語よりすこし大きく)
+declare -A SLOT_W=( [001]=reg [002]=bold [003]=reg [004]=bold [005]=reg [006]=bold [007]=reg [008]=bold )
+declare -A SLOT_H=( [001]=13  [002]=13   [003]=16  [004]=16   [005]=19  [006]=19   [007]=22  [008]=22 )
+
+# font registry: slug | regular TTF | bold TTF | display name
+MPLUS="$ROOT/fonts/MPLUS_FONTS/fonts/MPLUS1/ttf"
+ZEN="$ROOT/fonts/zen-marugothic/fonts/ttf"
+HACHI="$ROOT/fonts/HachiMaruPop/fonts/ttf"
+FONTS=(
+  "bizudpgothic|$BIZ_DIR/BIZUDPGothic-Regular.ttf|$BIZ_DIR/BIZUDPGothic-Bold.ttf|BIZ UDPGothic"
+  "mplus|$MPLUS/MPLUS1-Medium.ttf|$MPLUS/MPLUS1-Bold.ttf|M PLUS"
+  "zenmarugothic|$ZEN/ZenMaruGothic-Medium.ttf|$ZEN/ZenMaruGothic-Bold.ttf|Zen Maru Gothic"
+  "hachimarupop|$HACHI/HachiMaruPop-Regular.ttf|$HACHI/HachiMaruPop-Regular.ttf|Hachi Maru Pop"
 )
-NUM_SLOTS=18          # 000..018 (19 files total)
 
-echo "==> prepare"
-rm -rf "$WORK"; mkdir -p "$WORK/pack"
 [ -f "$CODEPOINTS" ] || "$VENV" scripts/gen_codepoints.py -o "$CODEPOINTS"
 [ -f "$PO" ] || "$VENV" scripts/gen_po.py
 
-echo "==> slot 000 (.mo) from lang/ja_JP/tintin.po"
-msgfmt "$PO" -o "$WORK/pack/000"
+build_one() {
+  local slug="$1" reg="$2" bold="$3" name="$4"
+  local work="$ROOT/build/work/$slug"
+  echo "==> [$slug] \"$name\""
+  rm -rf "$work"; mkdir -p "$work/pack"
 
-echo "==> slots 001-008: CJK extensions (baseline=max_height)"
-declare -A GEN  # height -> generated pbf path (generate each height once)
-for slot in $(printf '%s\n' "${!SLOT_HEIGHT[@]}" | sort); do
-  h="${SLOT_HEIGHT[$slot]}"
-  if [ -z "${GEN[$h]:-}" ]; then
-    pbf="$WORK/jp_${h}.pbf"
-    "$VENV" scripts/gen_jp_pbf.py --ttf "$TTF" --height "$h" \
-      --codepoints "$CODEPOINTS" --out "$pbf"
-    GEN[$h]="$pbf"
+  # 000: .mo with header Name = font display name
+  "$VENV" scripts/po_set_name.py "$name" "$PO" "$work/name.po"
+  msgfmt "$work/name.po" -o "$work/pack/000"
+
+  # 001-008: CJK extensions (reg/bold × render height) with BIZ UDP fallback
+  for slot in $(printf '%s\n' "${!SLOT_W[@]}" | sort); do
+    local w="${SLOT_W[$slot]}" h="${SLOT_H[$slot]}"
+    local primary fb
+    if [ "$w" = bold ]; then primary="$bold"; fb="$FALLBACK_BOLD"; else primary="$reg"; fb="$FALLBACK_REG"; fi
+    "$VENV" scripts/gen_jp_pbf.py --ttf "$primary" --height "$h" \
+      --codepoints "$CODEPOINTS" --fallback-ttf "$fb" --out "$work/pack/$slot" >/dev/null
+  done
+
+  # 009-018 empty
+  for i in $(seq 9 18); do : > "$work/pack/$(printf '%03d' "$i")"; done
+
+  local out="$ROOT/build/japanese-$slug.pbl"
+  "$VENV" scripts/pack_pbl.py "$out" "$work/pack" >/dev/null
+  echo "    -> $out ($(du -h "$out" | cut -f1))"
+}
+
+mkdir -p "$ROOT/build"
+want="${1:-}"
+for entry in "${FONTS[@]}"; do
+  IFS='|' read -r slug reg bold name <<<"$entry"
+  if [ -z "$want" ] || [ "$want" = "$slug" ]; then
+    build_one "$slug" "$reg" "$bold" "$name"
   fi
-  cp "${GEN[$h]}" "$WORK/pack/$slot"
 done
-
-echo "==> empty slots 009-$(printf '%03d' "$NUM_SLOTS")"
-for i in $(seq 9 "$NUM_SLOTS"); do
-  : > "$WORK/pack/$(printf '%03d' "$i")"
-done
-
-echo "==> pack -> $OUT"
-mkdir -p "$(dirname "$OUT")"
-"$VENV" scripts/pack_pbl.py "$OUT" "$WORK/pack"
-
-echo "==> done: $OUT"
-ls -l "$OUT"

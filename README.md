@@ -3,7 +3,14 @@
 Pebble Time 2（2026）のカスタム日本語言語パックです。
 
 バンドルされている言語パック (日本語 (Japanese (by Kuro)) V5) で起こる英数字と日本語のベースラインのずれを修正しています。
-英数字フォントはPebble標準フォント、日本語フォントにはBIZ UDPGothicを使用しています。
+英数字はPebble標準フォントのまま、日本語フォントを以下のフォントに変更できます。
+
+- BIZ UDPGothic
+- M PLUS 1
+- Zen Maru Gothic
+- Hachi Maru Pop
+
+**太字** にも対応しています。
 
 ## 仕組み
 
@@ -17,27 +24,35 @@ PebbleOS のシステムフォントは、英数字（Pebble 標準フォント�
 ## 実装の要点
 
 - **英数字**: パックに含まれていません。内蔵の base（Raster Gothic）がそのまま使われます。
-- **日本語**: BIZ UDPGothic を使います。各スロットを `baseline = max_height`（heightoffset 無し）で生成します。
-- **収録**: かな + 記号 + JIS X 0208（第1+第2水準, 約6,355漢字）。さらに JIS 外の常用記号（丸数字 ①〜㊿、ローマ数字 Ⅰ〜Ⅹ、№ ℡ ㈱、単位 ㎏ ㎡ など）も追加。すべて BMP なので `codepoint_bytes=2` です。
-- **翻訳**: デフォルトは**翻訳なし（英語のまま）**です。日本語化したい場合は、`lang/ja_JP/tintin.po` を編集してください。
+- **日本語**: かな + 記号 + JIS X 0208（第1+第2水準, 約6,355漢字）。さらに JIS 外の常用記号（丸数字 ①〜㊿、ローマ数字 Ⅰ〜Ⅹ、№ ℡ ㈱、単位 ㎏ ㎡ など）を表示できます。
+- **がたつきなし**: 日本語が **英語よりほんのすこし大きく**見えるように、漢字の下端が英数字のベースラインに乗るよう **フォントの descent ぶんだけ上げて** います。これによって英数字と漢字が混在していてもガタガタしません。
+- **太字対応**: 太字スロットに各フォントの Bold を入れています。
+- **フォールバック**: フォントに無い漢字は **BIZ UDPGothic** で補完し、全パックが JIS第1+第2水準を完全カバーします。
+- **翻訳**: デフォルトは**翻訳なし（英語のまま）**です。日本語化したい場合は `lang/ja_JP/tintin.po` を編集してください。
 
 ## 構成
 
 ```
-vendor/                    依存モジュール:
-  PebbleOS/                PebbleOS
-  morisawa-biz-ud-gothic/  BIZ UDPGothic
-scripts/                   スクリプト:
+vendor/
+  PebbleOS/                フォントツール (fontgen / pbf / pbpack)
+fonts/                     日本語フォント (submodule):
+  morisawa-biz-ud-gothic/  BIZ UDPGothic（フォールバックにも使用）
+  MPLUS_FONTS/             M PLUS 1
+  zen-marugothic/          Zen Maru Gothic
+  HachiMaruPop/            Hachi Maru Pop
+scripts/
   gen_codepoints.py        収録コードポイント生成
-  gen_jp_pbf.py            日本語フォント (.pbf) 生成
+  gen_jp_pbf.py            日本語フォント (.pbf) 生成（--fallback-ttf で欠け字補完）
   gen_po.py                UI 翻訳テンプレ (.po) 生成
+  po_set_name.py           .mo の表示名（フォント名）を設定
   pack_pbl.py              スロットを .pbl にパック
-  build_pack.sh            ビルドスクリプト
+  build_pack.sh            ビルド（フォント別 .pbl）
+  render_preview.py        実機前のPCプレビュー (PNG)
 codepoints/
   jp_codepoints.json       収録コードポイント
 lang/ja_JP/
   tintin.po                UI 翻訳ファイル
-build/                     ビルドディレクトリ
+build/                     生成物 japanese-<slug>.pbl ほか
 ```
 
 ## セットアップ & ビルド
@@ -49,12 +64,13 @@ git submodule update --init --recursive
 python3 -m venv .venv && . .venv/bin/activate
 pip install freetype-py Pillow
 
-bash scripts/build_pack.sh
-# -> build/japanese-custom.pbl
+bash scripts/build_pack.sh                 # 全フォントをビルド → build/japanese-<slug>.pbl
+bash scripts/build_pack.sh mplus           # 1フォントだけビルド
+python scripts/render_preview.py mplus     # 実機前にPCで見た目を確認 → build/preview-mplus.png
 ```
 
-生成した `build/japanese-custom.pbl` をスマホに転送し、Pebble(Core) アプリで開くと
-ロードされます。
+生成した `build/japanese-<slug>.pbl` をスマホに転送し、Pebble(Core) アプリで開くと
+サイドロードされます。Settings > Language の表示名はフォント名になります。
 
 ## ライセンス
 

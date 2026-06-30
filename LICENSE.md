@@ -217,8 +217,9 @@ follows.
 
 ## Third-party components
 
-This repository builds the language pack using the components below (included as
-git submodules). The built `.pbl` embeds rasterized **BIZ UDPGothic** glyphs, so
+This repository builds the language packs using the components below (included as
+git submodules). Each built `.pbl` embeds rasterized glyphs from one of the
+Japanese fonts below (plus BIZ UDPGothic as the fallback for missing kanji), so
 the SIL Open Font License applies to that output. Each component is governed by
 its own license.
 
@@ -324,3 +325,18 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 ```
+
+### M PLUS 1 - https://github.com/coz-m/MPLUS_FONTS
+
+Copyright 2021 The M+ FONTS Project Authors. Licensed under the SIL Open Font
+License, Version 1.1 (full text above).
+
+### Zen Maru Gothic - https://github.com/googlefonts/zen-marugothic
+
+Copyright 2021 The Zen Maru Gothic Project Authors. Licensed under the SIL Open
+Font License, Version 1.1 (full text above).
+
+### Hachi Maru Pop - https://github.com/noriokanisawa/HachiMaruPop
+
+Copyright 2020 The Hachi Maru Pop Project Authors. Licensed under the SIL Open
+Font License, Version 1.1 (full text above).
