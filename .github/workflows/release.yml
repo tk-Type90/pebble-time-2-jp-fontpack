@@ -1,0 +1,59 @@
+name: Build & Release
+
+on:
+  push:
+    tags: ["v*"]          # push a tag like v1.0.0 to cut a release
+  workflow_dispatch:       # or run manually to test the build
+
+permissions:
+  contents: write          # needed to create the Release and upload assets
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Init submodules (shallow)
+        run: git submodule update --init --recursive --depth 1 --jobs 4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install build deps
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gettext zip
+          python -m venv .venv
+          .venv/bin/pip install --upgrade pip freetype-py Pillow
+
+      - name: Build language packs
+        run: bash scripts/build_pack.sh
+
+      - name: Package release zip
+        run: |
+          ver="${GITHUB_REF_NAME:-dev}"
+          mkdir -p dist
+          cp LICENSE.md README.md build/
+          (cd build && zip -j "../dist/pebble-time-2-jp-fontpack-${ver}.zip" \
+              japanese-*.pbl LICENSE.md README.md)
+          ls -l build/japanese-*.pbl dist/*.zip
+
+      - name: Upload build artifacts (non-release runs)
+        uses: actions/upload-artifact@v4
+        with:
+          name: language-packs
+          path: |
+            build/japanese-*.pbl
+            dist/*.zip
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/japanese-*.pbl
+            dist/*.zip
+          generate_release_notes: true
