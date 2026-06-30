@@ -14,8 +14,8 @@ Pebble Time 2（2026）のカスタム日本語言語パックです。
 
 ## ダウンロード
 
-ビルド済みの言語パックは [Releases](https://github.com/harukasan/pebble-time-2-jp-fontpack/releases) ページで配布しています。
-使いたいフォントの `japanese-<フォント名>.pbl`（または全フォントをまとめた zip）をダウンロードし、スマホに転送して Pebble(Core) アプリで開くとサイドロードされます。
+ビルド済みの言語パックは [Releases](https://github.com/harukasan/pebble-time-2-jp-fontpack/releases) ページで**フォントごとの zip** として配布しています。
+使いたいフォントの zip をダウンロードして展開し、中の `japanese-<フォント名>-<バージョン>.pbl` をスマホに転送して Pebble(Core) アプリで開くとサイドロードされます。
 
 自分でビルドしたい場合は [セットアップ & ビルド](#セットアップ--ビルド) を参照してください。
 
@@ -71,12 +71,12 @@ git submodule update --init --recursive
 python3 -m venv .venv && . .venv/bin/activate
 pip install freetype-py Pillow
 
-bash scripts/build_pack.sh                 # 全フォントをビルド → build/japanese-<slug>.pbl
+bash scripts/build_pack.sh                 # 全フォントをビルド → build/japanese-<slug>-<バージョン>.pbl
 bash scripts/build_pack.sh mplus           # 1フォントだけビルド
 python scripts/render_preview.py mplus     # 実機前にPCで見た目を確認 → build/preview-mplus.png
 ```
 
-生成した `build/japanese-<slug>.pbl` をスマホに転送し、Pebble(Core) アプリで開くと
+生成した `build/japanese-<slug>-<バージョン>.pbl` をスマホに転送し、Pebble(Core) アプリで開くと
 サイドロードされます。Settings > Language の表示名はフォント名になります。
 
 ## ライセンス

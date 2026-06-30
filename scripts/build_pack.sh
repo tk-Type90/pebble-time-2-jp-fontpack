@@ -20,6 +20,8 @@ cd "$ROOT"
 VENV="$ROOT/.venv/bin/python"
 CODEPOINTS="$ROOT/codepoints/jp_codepoints.json"
 PO="$ROOT/lang/ja_JP/tintin.po"
+# stamp built files with the source commit (git describe), so a .pbl/zip is traceable
+VERSION="$(git -C "$ROOT" describe --tags --always --dirty 2>/dev/null || echo dev)"
 
 BIZ_DIR="$ROOT/fonts/morisawa-biz-ud-gothic/fonts/ttf"
 FALLBACK_REG="$BIZ_DIR/BIZUDPGothic-Regular.ttf"
@@ -65,7 +67,7 @@ build_one() {
   # 009-018 empty
   for i in $(seq 9 18); do : > "$work/pack/$(printf '%03d' "$i")"; done
 
-  local out="$ROOT/build/japanese-$slug.pbl"
+  local out="$ROOT/build/japanese-$slug-$VERSION.pbl"
   "$VENV" scripts/pack_pbl.py "$out" "$work/pack" >/dev/null
   echo "    -> $out ($(du -h "$out" | cut -f1))"
 }

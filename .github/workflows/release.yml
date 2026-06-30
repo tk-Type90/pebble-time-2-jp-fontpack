@@ -13,6 +13,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0      # full history + tags so `git describe` works
 
       - name: Init submodules (shallow)
         run: git submodule update --init --recursive --depth 1 --jobs 4
@@ -32,13 +34,16 @@ jobs:
       - name: Build language packs
         run: bash scripts/build_pack.sh
 
-      - name: Package release zip
+      - name: Package one zip per font
         run: |
-          ver="${GITHUB_REF_NAME:-dev}"
+          ver="$(git describe --tags --always --dirty)"
           mkdir -p dist
-          cp LICENSE.md README.md build/
-          (cd build && zip -j "../dist/pebble-time-2-jp-fontpack-${ver}.zip" \
-              japanese-*.pbl LICENSE.md README.md)
+          for slug in bizudpgothic mplus zenmarugothic hachimarupop; do
+            pbl="build/japanese-${slug}-${ver}.pbl"
+            [ -f "$pbl" ] || { echo "::error::missing $pbl"; exit 1; }
+            zip -j "dist/pebble-time-2-jp-fontpack-${slug}-${ver}.zip" \
+                "$pbl" LICENSE.md README.md
+          done
           ls -l build/japanese-*.pbl dist/*.zip
 
       - name: Upload build artifacts (non-release runs)
@@ -53,7 +58,5 @@ jobs:
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v2
         with:
-          files: |
-            build/japanese-*.pbl
-            dist/*.zip
+          files: dist/*.zip          # one zip per font (each contains the .pbl + LICENSE + README)
           generate_release_notes: true
