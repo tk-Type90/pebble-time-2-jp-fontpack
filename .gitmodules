@@ -1,0 +1,6 @@
+[submodule "vendor/PebbleOS"]
+	path = vendor/PebbleOS
+	url = https://github.com/coredevices/PebbleOS
+[submodule "vendor/morisawa-biz-ud-gothic"]
+	path = vendor/morisawa-biz-ud-gothic
+	url = https://github.com/googlefonts/morisawa-biz-ud-gothic

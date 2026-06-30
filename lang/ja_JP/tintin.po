@@ -1,0 +1,1680 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: 1\n"
+"Language: ja_JP\n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: Japanese\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "%.*s is not responding"
+msgstr ""
+
+msgid "This app requires a newer version of the Pebble firmware."
+msgstr ""
+
+msgid "This app uses RockyJS which is no longer supported."
+msgstr ""
+
+msgid "Snooze for %d minutes"
+msgstr ""
+
+msgid "Alarm dismissed"
+msgstr ""
+
+msgid "Pair?"
+msgstr ""
+
+msgid "Snoozed"
+msgstr ""
+
+msgid "Muted"
+msgstr ""
+
+msgid "Snooze"
+msgstr ""
+
+msgid "Mute %s"
+msgstr ""
+
+msgid "Mute 1 Hour"
+msgstr ""
+
+msgid "Mute Today"
+msgstr ""
+
+msgid "Mute Always"
+msgstr ""
+
+msgid "Mute Weekends"
+msgstr ""
+
+msgid "Mute Weekdays"
+msgstr ""
+
+msgid "Dismiss All"
+msgstr ""
+
+msgid "End Quiet Time"
+msgstr ""
+
+msgid "Start Quiet Time"
+msgstr ""
+
+msgid "Call Accepted"
+msgstr ""
+
+msgid "Disconnected"
+msgstr ""
+
+msgid "Call Ended"
+msgstr ""
+
+msgid "Call Declined"
+msgstr ""
+
+msgid "Run %s instead of %s as the background app?"
+msgstr ""
+
+msgid "While your Pebble was off wakeup events occurred for:\n"
+msgstr ""
+
+msgid "Fully Charged"
+msgstr ""
+
+msgid "Charging"
+msgstr ""
+
+msgid "Powered 'til %s"
+msgstr ""
+
+msgid "Update Complete"
+msgstr ""
+
+msgid "Update Failed"
+msgstr ""
+
+msgid "Resetting..."
+msgstr ""
+
+msgid "Snooze delay set to %d minutes"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Disable"
+msgstr ""
+
+msgid "Enable"
+msgstr ""
+
+msgid "Change Time"
+msgstr ""
+
+msgid "Change Days"
+msgstr ""
+
+msgid "Convert to Basic Alarm"
+msgstr ""
+
+msgid "Convert to Smart Alarm"
+msgstr ""
+
+msgid "Snooze Delay"
+msgstr ""
+
+msgid "5 minutes"
+msgstr ""
+
+msgid "10 minutes"
+msgstr ""
+
+msgid "15 minutes"
+msgstr ""
+
+msgid "30 minutes"
+msgstr ""
+
+msgid "1 hour"
+msgstr ""
+
+msgid "Check something first."
+msgstr ""
+
+msgid "New Smart Alarm"
+msgstr ""
+
+msgid "New Alarm"
+msgstr ""
+
+msgid "Wake up between"
+msgstr ""
+
+msgid "Wake up interval"
+msgstr ""
+
+msgid "Basic Alarm"
+msgstr ""
+
+msgid "Smart Alarm"
+msgstr ""
+
+msgid "Alarm Deleted"
+msgstr ""
+
+msgid "Limit reached."
+msgstr ""
+
+msgid "ON"
+msgstr ""
+
+msgid "OFF"
+msgstr ""
+
+msgid "Alarms"
+msgstr ""
+
+msgid "Not connected"
+msgstr ""
+
+msgid "No internet connection"
+msgstr ""
+
+msgid "Incompatible JS"
+msgstr ""
+
+msgid "Failed"
+msgstr ""
+
+msgid "mi"
+msgstr ""
+
+msgid "km"
+msgstr ""
+
+msgid "30 DAY AVG"
+msgstr ""
+
+msgid "CALORIES"
+msgstr ""
+
+msgid "DISTANCE"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid ": "
+msgstr ""
+
+msgid "%a: "
+msgstr ""
+
+msgid "SMTWTFS"
+msgstr ""
+
+msgid "Health requires the time to be synced. Please connect your phone."
+msgstr ""
+
+msgid "Health"
+msgstr ""
+
+msgid "Fat Burn"
+msgstr ""
+
+msgid "Endurance"
+msgstr ""
+
+msgid "Performance"
+msgstr ""
+
+msgid "TIME IN ZONES"
+msgstr ""
+
+msgid "BPM"
+msgstr ""
+
+msgid "Enable heart rate monitoring in the mobile app"
+msgstr ""
+
+msgid "30 DAY"
+msgstr ""
+
+msgid "SLEEP SESSION"
+msgstr ""
+
+msgid "DEEP SLEEP"
+msgstr ""
+
+msgid "TYPICAL %s"
+msgstr ""
+
+msgid "--°"
+msgstr ""
+
+msgid "%i° - %s"
+msgstr ""
+
+msgid "%i°"
+msgstr ""
+
+msgid "Music"
+msgstr ""
+
+msgid "Done"
+msgstr ""
+
+msgid "Clear history?"
+msgstr ""
+
+msgid "Clear All"
+msgstr ""
+
+msgid "No notifications"
+msgstr ""
+
+msgid "Notifications"
+msgstr ""
+
+msgid "Completed"
+msgstr ""
+
+msgid "Postpone"
+msgstr ""
+
+msgid "Remove"
+msgstr ""
+
+msgid "Added"
+msgstr ""
+
+msgid "Reminder"
+msgstr ""
+
+msgid "Unknown"
+msgstr ""
+
+msgid "Select Contact"
+msgstr ""
+
+msgid "Send Text"
+msgstr ""
+
+msgid "No background apps"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Background App"
+msgstr ""
+
+msgid "<Untitled>"
+msgstr ""
+
+msgid "Pairing Instructions"
+msgstr ""
+
+msgid "%u Paired Phones"
+msgstr ""
+
+msgid "%u Paired Phone"
+msgstr ""
+
+msgid "Connected"
+msgstr ""
+
+msgid "Sharing Heart Rate ❤"
+msgstr ""
+
+msgid "Connection"
+msgstr ""
+
+msgid "Airplane Mode"
+msgstr ""
+
+msgid "Disabling..."
+msgstr ""
+
+msgid "Enabling..."
+msgstr ""
+
+msgid "Disable Airplane Mode to connect."
+msgstr ""
+
+msgid "Open the Pebble app on your phone to connect."
+msgstr ""
+
+msgid "Forget this device to pair a new device."
+msgstr ""
+
+msgid "Bluetooth"
+msgstr ""
+
+msgid "Custom"
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Low"
+msgstr ""
+
+msgid "Medium"
+msgstr ""
+
+msgid "High"
+msgstr ""
+
+msgid "Blinding"
+msgstr ""
+
+msgid "INTENSITY"
+msgstr ""
+
+msgid "Intensity"
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "Left-Handed"
+msgstr ""
+
+msgid "Orientation"
+msgstr ""
+
+msgid "3 Seconds"
+msgstr ""
+
+msgid "5 Seconds"
+msgstr ""
+
+msgid "8 Seconds"
+msgstr ""
+
+msgid "TIMEOUT"
+msgstr ""
+
+msgid "Timeout"
+msgstr ""
+
+msgid "Double Tap"
+msgstr ""
+
+msgid "Tap"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "WAKE ON TOUCH"
+msgstr ""
+
+msgid "Wake on touch"
+msgstr ""
+
+msgid "Centered"
+msgstr ""
+
+msgid "Scaled (Nearest)"
+msgstr ""
+
+msgid "Scaled (Bilinear)"
+msgstr ""
+
+msgid "Legacy App Display"
+msgstr ""
+
+msgid "Backlight"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Wake on motion"
+msgstr ""
+
+msgid "Ambient Sensor"
+msgstr ""
+
+msgid "Dynamic Backlight"
+msgstr ""
+
+msgid "Max Intensity"
+msgstr ""
+
+msgid "Touch"
+msgstr ""
+
+msgid "Legacy Apps"
+msgstr ""
+
+msgid "Scaled"
+msgstr ""
+
+msgid "Display"
+msgstr ""
+
+msgid "Perform factory reset?"
+msgstr ""
+
+msgid "Kilometers"
+msgstr ""
+
+msgid "Miles"
+msgstr ""
+
+msgid "10 Minutes"
+msgstr ""
+
+msgid "30 Minutes"
+msgstr ""
+
+msgid "1 Hour"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "HR Monitoring"
+msgstr ""
+
+msgid "Health Tracking"
+msgstr ""
+
+msgid "Distance Unit"
+msgstr ""
+
+msgid "HR During Activity"
+msgstr ""
+
+msgid "Allow All Notifications"
+msgstr ""
+
+msgid "Allow Phone Calls Only"
+msgstr ""
+
+msgid "Mute All Notifications"
+msgstr ""
+
+msgid "Filter"
+msgstr ""
+
+msgid "Smaller"
+msgstr ""
+
+msgid "Larger"
+msgstr ""
+
+msgid "Text Size"
+msgstr ""
+
+msgid "15 Seconds"
+msgstr ""
+
+msgid "30 Seconds"
+msgstr ""
+
+msgid "1 Minute"
+msgstr ""
+
+msgid "3 Minutes"
+msgstr ""
+
+msgid "Classic"
+msgstr ""
+
+msgid "Flat Black"
+msgstr ""
+
+msgid "Banner Style"
+msgstr ""
+
+msgid "Beginning"
+msgstr ""
+
+msgid "End"
+msgstr ""
+
+msgid "Vibe Timing"
+msgstr ""
+
+msgid "Tap Up"
+msgstr ""
+
+msgid "Tap Down"
+msgstr ""
+
+msgid "Hold Up"
+msgstr ""
+
+msgid "Hold Center"
+msgstr ""
+
+msgid "Hold Down"
+msgstr ""
+
+msgid "Hold Back"
+msgstr ""
+
+msgid "Quick Launch"
+msgstr ""
+
+msgid "Quiet All Notifications"
+msgstr ""
+
+msgid "Allow Phone Calls"
+msgstr ""
+
+msgid "Show"
+msgstr ""
+
+msgid "Hide"
+msgstr ""
+
+msgid "Change Schedule"
+msgstr ""
+
+msgid "Manual"
+msgstr ""
+
+msgid "Calendar Aware"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Weekdays"
+msgstr ""
+
+msgid "Weekends"
+msgstr ""
+
+msgid "Interruptions"
+msgstr ""
+
+msgid "Motion Backlight"
+msgstr ""
+
+msgid "Mute Speaker"
+msgstr ""
+
+msgid "Quiet Time"
+msgstr ""
+
+msgid "You're all set"
+msgstr ""
+
+msgid "Forget"
+msgstr ""
+
+msgid "Stop Sharing Heart Rate"
+msgstr ""
+
+msgid "Settings"
+msgstr ""
+
+msgid "Information"
+msgstr ""
+
+msgid "Certification"
+msgstr ""
+
+msgid "Stand-By Mode"
+msgstr ""
+
+msgid "Debugging"
+msgstr ""
+
+msgid "Shut Down"
+msgstr ""
+
+msgid "Factory Reset"
+msgstr ""
+
+msgid "BT Address"
+msgstr ""
+
+msgid "Firmware"
+msgstr ""
+
+msgid "Recovery"
+msgstr ""
+
+msgid "Bootloader"
+msgstr ""
+
+msgid "Hardware"
+msgstr ""
+
+msgid "Serial"
+msgstr ""
+
+msgid "Uptime"
+msgstr ""
+
+msgid "Legal"
+msgstr ""
+
+msgid "Core dump and reboot?"
+msgstr ""
+
+msgid "Very Low"
+msgstr ""
+
+msgid "Medium-Low"
+msgstr ""
+
+msgid "Medium-High"
+msgstr ""
+
+msgid "Very High"
+msgstr ""
+
+msgid "Motion Sensitivity"
+msgstr ""
+
+msgid "High performance"
+msgstr ""
+
+msgid "Low power"
+msgstr ""
+
+msgid "Power Mode"
+msgstr ""
+
+msgid "CoreDump now"
+msgstr ""
+
+msgid "CoreDump shortcut"
+msgstr ""
+
+msgid "ALS Threshold"
+msgstr ""
+
+msgid "Dyn BL Min Threshold"
+msgstr ""
+
+msgid "Shake Log Info"
+msgstr ""
+
+msgid "Vibe Log Info"
+msgstr ""
+
+msgid "Compact Settings DBs"
+msgstr ""
+
+msgid "10 back-button presses"
+msgstr ""
+
+msgid "PebbleOS developers only!"
+msgstr ""
+
+msgid "See details..."
+msgstr ""
+
+msgid "Do you want to shut down?"
+msgstr ""
+
+msgid "System"
+msgstr ""
+
+msgid "Accent Color"
+msgstr ""
+
+msgid "Themes"
+msgstr ""
+
+msgid "Timezone"
+msgstr ""
+
+msgid "Set Time"
+msgstr ""
+
+msgid "Set Date"
+msgstr ""
+
+msgid "Time Source"
+msgstr ""
+
+msgid "Automatic"
+msgstr ""
+
+msgid "Time Format"
+msgstr ""
+
+msgid "24h"
+msgstr ""
+
+msgid "12h"
+msgstr ""
+
+msgid "Timezone Source"
+msgstr ""
+
+msgid "Date & Time"
+msgstr ""
+
+msgid "Start Time"
+msgstr ""
+
+msgid "5 Min Before"
+msgstr ""
+
+msgid "10 Min Before"
+msgstr ""
+
+msgid "15 Min Before"
+msgstr ""
+
+msgid "30 Min Before"
+msgstr ""
+
+msgid "Timing"
+msgstr ""
+
+msgid "Quick View"
+msgstr ""
+
+msgid "Appears on your watchface when an event is about to start."
+msgstr ""
+
+msgid "Timeline"
+msgstr ""
+
+msgid "Incoming Calls"
+msgstr ""
+
+msgid "Hourly Notice"
+msgstr ""
+
+msgid "On Disconnect"
+msgstr ""
+
+msgid "Sounds & Haptics"
+msgstr ""
+
+msgid "Vibrations"
+msgstr ""
+
+msgid "No events"
+msgstr ""
+
+msgid "Timeline Future"
+msgstr ""
+
+msgid "Timeline Past"
+msgstr ""
+
+msgid "Turn On Airplane Mode?"
+msgstr ""
+
+msgid "Turn Off Airplane Mode?"
+msgstr ""
+
+msgid "Turn On Backlight?"
+msgstr ""
+
+msgid "Turn Off Backlight?"
+msgstr ""
+
+msgid "Backlight On"
+msgstr ""
+
+msgid "Backlight Off"
+msgstr ""
+
+msgid "Turn On Motion Backlight?"
+msgstr ""
+
+msgid "Turn Off Motion Backlight?"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Watchfaces"
+msgstr ""
+
+msgid "--° / --°"
+msgstr ""
+
+msgid "%i° / --°"
+msgstr ""
+
+msgid "--° / %i°"
+msgstr ""
+
+msgid "%i° / %i°"
+msgstr ""
+
+msgid "TOMORROW"
+msgstr ""
+
+msgid "Weather"
+msgstr ""
+
+msgid "FAT BURN"
+msgstr ""
+
+msgid "ENDURANCE"
+msgstr ""
+
+msgid "PERFORMANCE"
+msgstr ""
+
+msgid "HEART RATE"
+msgstr ""
+
+msgid "DURATION"
+msgstr ""
+
+msgid "AVG PACE"
+msgstr ""
+
+msgid "AVG PACE (/MI)"
+msgstr ""
+
+msgid "AVG PACE (/KM)"
+msgstr ""
+
+msgid "PACE"
+msgstr ""
+
+msgid "PACE (/MI)"
+msgstr ""
+
+msgid "PACE (/KM)"
+msgstr ""
+
+msgid "SPEED"
+msgstr ""
+
+msgid "SPEED (MPH)"
+msgstr ""
+
+msgid "SPEED (KM/H)"
+msgstr ""
+
+msgid "DISTANCE (MI)"
+msgstr ""
+
+msgid "DISTANCE (KM)"
+msgstr ""
+
+msgid "STEPS"
+msgstr ""
+
+msgid "MPH"
+msgstr ""
+
+msgid "KM/H"
+msgstr ""
+
+msgid "End Workout?"
+msgstr ""
+
+msgid "Sports"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "End Workout"
+msgstr ""
+
+msgid "Open Workout"
+msgstr ""
+
+msgid "Workout"
+msgstr ""
+
+msgid "Walk"
+msgstr ""
+
+msgid "Run"
+msgstr ""
+
+msgid "Workout requires the time to be synced. Please connect your phone."
+msgstr ""
+
+msgid "Enable Pebble Health in the mobile app to track workouts"
+msgstr ""
+
+msgid "%d BPM"
+msgstr ""
+
+msgid "%d,%03d"
+msgstr ""
+
+msgid "%d"
+msgstr ""
+
+msgid "Standard - Low"
+msgstr ""
+
+msgid "Standard - High"
+msgstr ""
+
+msgid "Pulse"
+msgstr ""
+
+msgid "Nudge Nudge"
+msgstr ""
+
+msgid "Jackhammer"
+msgstr ""
+
+msgid "Gentle"
+msgstr ""
+
+msgid "I feel fabulous!"
+msgstr ""
+
+msgid "About average"
+msgstr ""
+
+msgid "I'm still tired"
+msgstr ""
+
+msgid "Awesome!"
+msgstr ""
+
+msgid "Keep it up!"
+msgstr ""
+
+msgid "We'll get there!"
+msgstr ""
+
+msgid "I feel great!"
+msgstr ""
+
+msgid "About the same"
+msgstr ""
+
+msgid "Not feeling it"
+msgstr ""
+
+msgid "Activity Summary"
+msgstr ""
+
+msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
+msgstr ""
+
+msgid "GREAT DAY TODAY"
+msgstr ""
+
+msgid "You're being consistent and that's important, keep at it!"
+msgstr ""
+
+msgid "CONSISTENT!"
+msgstr ""
+
+msgid "Resting is fine, but try to recover and step it up tomorrow!"
+msgstr ""
+
+msgid "NOT VERY ACTIVE"
+msgstr ""
+
+msgid "Sleep Summary"
+msgstr ""
+
+msgid "You had a good night! Feel the energy 😃"
+msgstr ""
+
+msgid "It's great that you're keeping a consistent sleep routine!"
+msgstr ""
+
+msgid "A good night's sleep goes a long way! Try to get more hours tonight."
+msgstr ""
+
+msgid "Open App"
+msgstr ""
+
+msgid "BELOW AVG"
+msgstr ""
+
+msgid "Below avg"
+msgstr ""
+
+msgid "ON AVG"
+msgstr ""
+
+msgid "On avg"
+msgstr ""
+
+msgid "ABOVE AVG"
+msgstr ""
+
+msgid "Above avg"
+msgstr ""
+
+msgid "%H:%M"
+msgstr ""
+
+msgid "%l:%M%p"
+msgstr ""
+
+msgid "%uH %uM Sleep"
+msgstr ""
+
+msgid "Nap Time"
+msgstr ""
+
+msgid "%s of sleep"
+msgstr ""
+
+msgid "YOU NAPPED"
+msgstr ""
+
+msgid "Of napping"
+msgstr ""
+
+msgid "%s - %s"
+msgstr ""
+
+msgid "I need more"
+msgstr ""
+
+msgid "Aren't naps great? You knocked out for %dH %dM!"
+msgstr ""
+
+msgid "I didn't nap!?"
+msgstr ""
+
+msgid "Open Pin"
+msgstr ""
+
+msgid "Good job! You walked %d steps today–do it again tomorrow."
+msgstr ""
+
+msgid "You walked %d steps today. Good news is the sky's the limit!"
+msgstr ""
+
+msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
+msgstr ""
+
+msgid "%u Steps"
+msgstr ""
+
+msgid "Didn’t that walk feel good?"
+msgstr ""
+
+msgid "Way to keep it active!"
+msgstr ""
+
+msgid "You got the moves!"
+msgstr ""
+
+msgid "Gettin' your step on?"
+msgstr ""
+
+msgid "Feelin' hot? Cause you're on 🔥"
+msgstr ""
+
+msgid "Hey lightning bolt, way to go!"
+msgstr ""
+
+msgid "You're a machine!"
+msgstr ""
+
+msgid "Hey speedster, we can barely keep up!"
+msgstr ""
+
+msgid "Way to show us what you're made of 👊"
+msgstr ""
+
+msgid "Workin' up a sweat?"
+msgstr ""
+
+msgid "Well done 💪"
+msgstr ""
+
+msgid "Endorphin rush?"
+msgstr ""
+
+msgid "Can't stop, won't stop 👊"
+msgstr ""
+
+msgid "Keepin' that heart healthy! ❤"
+msgstr ""
+
+msgid "%d Min"
+msgstr ""
+
+msgid "Avg Pace"
+msgstr ""
+
+msgid "Distance"
+msgstr ""
+
+msgid "Steps"
+msgstr ""
+
+msgid "Active Calories"
+msgstr ""
+
+msgid "Avg HR"
+msgstr ""
+
+msgid "%dH"
+msgstr ""
+
+msgid "%dM"
+msgstr ""
+
+msgid "%d:%d"
+msgstr ""
+
+msgid "h"
+msgstr ""
+
+msgid " "
+msgstr ""
+
+msgid "min"
+msgstr ""
+
+msgid "%d.%d"
+msgstr ""
+
+msgid "Alarm"
+msgstr ""
+
+msgid "EVERY DAY"
+msgstr ""
+
+msgid "Every Day"
+msgstr ""
+
+msgid "WEEKDAYS"
+msgstr ""
+
+msgid "WEEKENDS"
+msgstr ""
+
+msgid "ONCE"
+msgstr ""
+
+msgid "Once"
+msgstr ""
+
+msgid "CUSTOM"
+msgstr ""
+
+msgid "Sun"
+msgstr ""
+
+msgid "Mon"
+msgstr ""
+
+msgid "Tue"
+msgstr ""
+
+msgid "Wed"
+msgstr ""
+
+msgid "Thu"
+msgstr ""
+
+msgid "Fri"
+msgstr ""
+
+msgid "Sat"
+msgstr ""
+
+msgid "Sundays"
+msgstr ""
+
+msgid "Mondays"
+msgstr ""
+
+msgid "Tuesdays"
+msgstr ""
+
+msgid "Wednesdays"
+msgstr ""
+
+msgid "Thursdays"
+msgstr ""
+
+msgid "Fridays"
+msgstr ""
+
+msgid "Saturdays"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "%R"
+msgstr ""
+
+msgid "%l:%M"
+msgstr ""
+
+msgid "%p"
+msgstr ""
+
+msgid "All day"
+msgstr ""
+
+msgid "Now"
+msgstr ""
+
+msgid " MIN. TO"
+msgstr ""
+
+msgid "Yesterday"
+msgstr ""
+
+msgid "Tomorrow"
+msgstr ""
+
+msgid "%A"
+msgstr ""
+
+msgid "%B %d"
+msgstr ""
+
+msgid "%l:%M %p"
+msgstr ""
+
+msgid "Yesterday, %l:%M %p"
+msgstr ""
+
+msgid "Yesterday, %R"
+msgstr ""
+
+msgid "%b %e, %l:%M %p"
+msgstr ""
+
+msgid "%B %e"
+msgstr ""
+
+msgid "%b %e, %R"
+msgstr ""
+
+msgid "%a, %l:%M %p"
+msgstr ""
+
+msgid "%a, %R"
+msgstr ""
+
+msgid "%lu H AGO"
+msgstr ""
+
+msgid "An hour ago"
+msgstr ""
+
+msgid "%lu hours ago"
+msgstr ""
+
+msgid "%lu MIN AGO"
+msgstr ""
+
+msgid "%lu minute ago"
+msgstr ""
+
+msgid "%lu minutes ago"
+msgstr ""
+
+msgid "NOW"
+msgstr ""
+
+msgid "IN %lu MIN"
+msgstr ""
+
+msgid "In %lu minute"
+msgstr ""
+
+msgid "In %lu minutes"
+msgstr ""
+
+msgid "IN %lu H"
+msgstr ""
+
+msgid "In %lu hour"
+msgstr ""
+
+msgid "In %lu hours"
+msgstr ""
+
+msgid "%m/%d"
+msgstr ""
+
+msgid "%b "
+msgstr ""
+
+msgid "%B "
+msgstr ""
+
+msgid "%e"
+msgstr ""
+
+msgid "this morning"
+msgstr ""
+
+msgid "this afternoon"
+msgstr ""
+
+msgid "this evening"
+msgstr ""
+
+msgid "tonight"
+msgstr ""
+
+msgid "tomorrow morning"
+msgstr ""
+
+msgid "tomorrow afternoon"
+msgstr ""
+
+msgid "tomorrow evening"
+msgstr ""
+
+msgid "tomorrow night"
+msgstr ""
+
+msgid "the day after tomorrow"
+msgstr ""
+
+msgid "the foreseeable future"
+msgstr ""
+
+msgid "sent an attachment"
+msgstr ""
+
+msgid "Call Back"
+msgstr ""
+
+msgid "Calendar Aware enables Quiet Time automatically during calendar events."
+msgstr ""
+
+msgid "Start Quiet Time?"
+msgstr ""
+
+msgid "End Quiet Time?"
+msgstr ""
+
+msgid " - "
+msgstr ""
+
+msgid "All Day"
+msgstr ""
+
+msgid "Recurring"
+msgstr ""
+
+msgid "STARTS "
+msgstr ""
+
+msgid "Broadcaster"
+msgstr ""
+
+msgid "Can't connect. Relaunch Pebble Time app on phone."
+msgstr ""
+
+msgid "Removed"
+msgstr ""
+
+msgid "Dismissed"
+msgstr ""
+
+msgid "Deleted"
+msgstr ""
+
+msgid "Thanks!"
+msgstr ""
+
+msgid "Calendar"
+msgstr ""
+
+msgid "Reminders"
+msgstr ""
+
+msgid "Intercom"
+msgstr ""
+
+msgid "Ok"
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "Call me"
+msgstr ""
+
+msgid "Call you later"
+msgstr ""
+
+msgid "Reply with Voice"
+msgstr ""
+
+msgid "Voice"
+msgstr ""
+
+msgid "Canned messages"
+msgstr ""
+
+msgid "Emoji"
+msgstr ""
+
+msgid "In 15 minutes"
+msgstr ""
+
+msgid "Later today"
+msgstr ""
+
+msgid "Last updated"
+msgstr ""
+
+msgid "Standard - Medium"
+msgstr ""
+
+msgid "Jan"
+msgstr ""
+
+msgid "Feb"
+msgstr ""
+
+msgid "Mar"
+msgstr ""
+
+msgid "Apr"
+msgstr ""
+
+msgid "May"
+msgstr ""
+
+msgid "Jun"
+msgstr ""
+
+msgid "Jul"
+msgstr ""
+
+msgid "Aug"
+msgstr ""
+
+msgid "Sep"
+msgstr ""
+
+msgid "Oct"
+msgstr ""
+
+msgid "Nov"
+msgstr ""
+
+msgid "Dec"
+msgstr ""
+
+msgid "January"
+msgstr ""
+
+msgid "February"
+msgstr ""
+
+msgid "March"
+msgstr ""
+
+msgid "April"
+msgstr ""
+
+msgid "June"
+msgstr ""
+
+msgid "July"
+msgstr ""
+
+msgid "August"
+msgstr ""
+
+msgid "September"
+msgstr ""
+
+msgid "October"
+msgstr ""
+
+msgid "November"
+msgstr ""
+
+msgid "December"
+msgstr ""
+
+msgid "Sunday"
+msgstr ""
+
+msgid "Monday"
+msgstr ""
+
+msgid "Tuesday"
+msgstr ""
+
+msgid "Wednesday"
+msgstr ""
+
+msgid "Thursday"
+msgstr ""
+
+msgid "Friday"
+msgstr ""
+
+msgid "Saturday"
+msgstr ""
+
+msgid "%H:%M:%S"
+msgstr ""
+
+msgid "%m/%d/%y"
+msgstr ""
+
+msgid "%a %b %e %H:%M:%S %Y"
+msgstr ""
+
+msgid "%I:%M:%S %p"
+msgstr ""
+
+msgid "AM"
+msgstr ""
+
+msgid "PM"
+msgstr ""
+
+msgid "am"
+msgstr ""
+
+msgid "pm"
+msgstr ""
+
+msgid ":"
+msgstr ""
+
+msgid ", "
+msgstr ""
+
+msgid ", and "
+msgstr ""
+
+msgid " sec"
+msgstr ""
+
+msgid " second"
+msgstr ""
+
+msgid " seconds"
+msgstr ""
+
+msgid " min"
+msgstr ""
+
+msgid " minute"
+msgstr ""
+
+msgid " minutes"
+msgstr ""
+
+msgid " hr"
+msgstr ""
+
+msgid " hour"
+msgstr ""
+
+msgid " hours"
+msgstr ""
+
+msgid " d"
+msgstr ""
+
+msgid " day"
+msgstr ""
+
+msgid " days"
+msgstr ""
+
+msgid " mo"
+msgstr ""
+
+msgid " month"
+msgstr ""
+
+msgid " months"
+msgstr ""
+
+msgid " yr"
+msgstr ""
+
+msgid " year"
+msgstr ""
+
+msgid " years"
+msgstr ""
+
+msgid "Check bluetooth connection"
+msgstr ""
+
+msgid "Start"
+msgstr ""
+
+msgid "Dictation is not available."
+msgstr ""
+
+msgid "Error occurred. Try again."
+msgstr ""
+
+msgid "Enable voice in the settings page of the Pebble app."
+msgstr ""
+
+msgid "Missed that. Try again."
+msgstr ""
+
+msgid "Listening"
+msgstr ""
+

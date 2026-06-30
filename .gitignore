@@ -1,0 +1,12 @@
+# build artifacts
+/build/
+*.pbf
+*.pbl
+*.pyc
+__pycache__/
+
+# python venv
+/.venv/
+
+# extracted working dirs
+/work/
