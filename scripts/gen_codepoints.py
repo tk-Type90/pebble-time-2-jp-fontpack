@@ -51,6 +51,18 @@ def main():
     cps.add(0x3001)  # 、
     cps.add(0x3002)  # 。
 
+    # Common symbols used in modern Japanese text but absent from JIS X 0208
+    # (all present in BIZ UDPGothic; glyphs the font lacks are skipped at build).
+    cps.update(range(0x2460, 0x2474))  # ① - ⑳
+    cps.add(0x24EA)                    # ⓪
+    cps.update(range(0x3251, 0x3260))  # ㉑ - ㉟
+    cps.update(range(0x32B1, 0x32C0))  # ㊱ - ㊿
+    cps.update(range(0x2160, 0x216A))  # Ⅰ - Ⅹ (Roman numerals, upper)
+    cps.update(range(0x2170, 0x217A))  # ⅰ - ⅹ (Roman numerals, lower)
+    cps.update([0x2116, 0x2121, 0x3231, 0x3232, 0x3239])  # № ℡ ㈱ ㈲ ㈹
+    cps.update([0x338F, 0x339C, 0x339D, 0x339E, 0x33A1, 0x33A5, 0x3349, 0x3351])  # ㎏㎜㎝㎞㎡㎥㍉㍑
+    cps.update([0x2014, 0xFF5E, 0x2194, 0x2713, 0x2661])  # — ～ ↔ ✓ ♡
+
     out = {"codepoints": sorted(cps)}
     with open(args.output, "w") as f:
         json.dump(out, f)
