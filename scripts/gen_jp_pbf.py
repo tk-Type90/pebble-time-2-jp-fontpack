@@ -7,8 +7,8 @@ PebbleOS v4.19.1 reverted the firmware-side baseline alignment that existed only
 in v4.18.0/v4.19.0: glyphs now render at their stored offset_top with no
 correction, so the pack itself must anchor its baselines where the paired base
 (Latin Raster Gothic) font's baseline sits. `--base-height` names that anchor
-(the base font's max_height); on top of it, glyphs are raised by the font's CJK
-descent so kanji sit ON the Latin baseline rather than dipping below it.
+(the base font's max_height); on top of it, glyphs are raised by the mode of
+the hiragana ink-bottom overhang so typical kana sit ON the Latin baseline.
 
 With `--fallback-ttf`, any target codepoint the primary font lacks is rendered
 from the fallback font (BIZ UDPGothic, full JIS coverage) at the SAME max_height,
@@ -35,18 +35,35 @@ from pbf_extract import extract_pbf  # noqa: E402
 from pbf_repack import build_pbf  # noqa: E402
 
 
-REF_KANJI = 0x56FD  # 国: fills the em; its ink below the baseline = the CJK descent
+# Basic hiragana (no small forms): the vertical reference for the whole pack.
+REF_HIRAGANA = "あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん"
+
+# Rendering flags must match fontgen's glyph_bits() so the measured overhang is
+# exactly what ends up in the pack.
+_LOAD_FLAGS = (freetype.FT_LOAD_RENDER | freetype.FT_LOAD_MONOCHROME
+               | freetype.FT_LOAD_TARGET_MONO)
 
 
 def _descent(ttf, height):
-    """Pixels a full kanji drops below the baseline at this size (the font's CJK
-    descent). We shift glyphs up by this so kanji sit ON the Latin baseline rather
-    than dipping below it (which makes mixed-line Latin look like it floats up)."""
+    """Typical pixels hiragana ink drops below the baseline at this size: the
+    mode across the basic hiragana (ties -> smaller, so no tied glyph floats).
+    Japanese text is kana-dominant, so raising glyphs by this puts the most
+    common kana ink bottom ON the Latin baseline and mixed lines read flush;
+    kanji land flush or dip 1px below it (the natural CJK position). A single
+    deep reference glyph (e.g. 国) instead would float most kana by 1px at
+    sizes where their descent quantizes shallower."""
     f = freetype.Face(ttf)
     f.set_pixel_sizes(0, height)
-    f.load_glyph(f.get_char_index(REF_KANJI),
-                 freetype.FT_LOAD_RENDER | freetype.FT_LOAD_TARGET_MONO)
-    return max(0, f.glyph.bitmap.rows - f.glyph.bitmap_top)
+    hist = {}
+    for ch in REF_HIRAGANA:
+        idx = f.get_char_index(ord(ch))
+        if not idx:
+            continue
+        f.load_glyph(idx, _LOAD_FLAGS)
+        d = f.glyph.bitmap.rows - f.glyph.bitmap_top
+        hist[d] = hist.get(d, 0) + 1
+    mode = max(hist.items(), key=lambda kv: (kv[1], -kv[0]))[0]
+    return max(0, mode)
 
 
 def _gen(ttf, height, codepoints, out, max_glyph_size, legacy, voffset):
@@ -71,8 +88,8 @@ def main():
     ap.add_argument("--max-glyph-size", type=int, default=256)
     ap.add_argument("--legacy", action="store_true")
     ap.add_argument("--voffset", type=int, default=None,
-                    help="shift glyphs up N px so kanji sit on the Latin baseline "
-                         "(default: auto = the font's CJK descent)")
+                    help="shift glyphs up N px so kana sit on the Latin baseline "
+                         "(default: auto = mode of the hiragana ink-bottom overhang)")
     ap.add_argument("--base-height", type=int, default=None,
                     help="max_height of the paired base (Latin) font. Firmware "
                          "v4.19.1+ applies no baseline correction, so the anchor "
