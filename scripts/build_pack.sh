@@ -5,8 +5,9 @@
 #   000      = our .mo (English UI; header "Name:" = font name, shown on the watch)
 #   001..008 = CJK extensions. Bold slots (002/004/006/008) use the font's Bold
 #              weight; regular slots use Medium/Regular. Rendered slightly larger
-#              than the Latin so Japanese reads a touch bigger than English, at
-#              baseline=max_height so PebbleOS aligns it with the base Raster Gothic.
+#              than the Latin so Japanese reads a touch bigger than English, with
+#              baselines baked to the paired base Raster Gothic's max_height
+#              (PebbleOS v4.19.1+ applies no baseline correction of its own).
 #   009..018 = empty
 # Any codepoint the primary font lacks is filled from BIZ UDPGothic (full JIS).
 # Latin is never included (it comes from the watch's base Gothic).
@@ -30,6 +31,9 @@ FALLBACK_BOLD="$BIZ_DIR/BIZUDPGothic-Bold.ttf"
 # slot -> weight / CJK render height (tunable: 日本語を英語よりすこし大きく)
 declare -A SLOT_W=( [001]=reg [002]=bold [003]=reg [004]=bold [005]=reg [006]=bold [007]=reg [008]=bold )
 declare -A SLOT_H=( [001]=13  [002]=13   [003]=16  [004]=16   [005]=19  [006]=19   [007]=22  [008]=22 )
+# slot -> max_height of the paired base Raster Gothic (resources/*/base/pbf/GOTHIC_*.pbf,
+# see render_preview.py SLOTS); the baseline anchor baked into each extension
+declare -A SLOT_B=( [001]=14  [002]=14   [003]=18  [004]=18   [005]=24  [006]=24   [007]=28  [008]=28 )
 
 # font registry: slug | regular TTF | bold TTF | display name
 MPLUS="$ROOT/fonts/MPLUS_FONTS/fonts/MPLUS1/ttf"
@@ -57,10 +61,10 @@ build_one() {
 
   # 001-008: CJK extensions (reg/bold × render height) with BIZ UDP fallback
   for slot in $(printf '%s\n' "${!SLOT_W[@]}" | sort); do
-    local w="${SLOT_W[$slot]}" h="${SLOT_H[$slot]}"
+    local w="${SLOT_W[$slot]}" h="${SLOT_H[$slot]}" b="${SLOT_B[$slot]}"
     local primary fb
     if [ "$w" = bold ]; then primary="$bold"; fb="$FALLBACK_BOLD"; else primary="$reg"; fb="$FALLBACK_REG"; fi
-    "$VENV" scripts/gen_jp_pbf.py --ttf "$primary" --height "$h" \
+    "$VENV" scripts/gen_jp_pbf.py --ttf "$primary" --height "$h" --base-height "$b" \
       --codepoints "$CODEPOINTS" --fallback-ttf "$fb" --out "$work/pack/$slot" >/dev/null
   done
 

@@ -1,9 +1,14 @@
 #!/usr/bin/env python3
 """Generate a CJK extension .pbf for a Pebble language pack slot.
 
-Drives the (CLI-less) `Font` class from PebbleOS tools/font/fontgen.py. Glyphs are
-anchored at baseline = max_height (fontgen default: offset_top = max_height -
-bitmap_top), so PebbleOS lines them up with the base Raster Gothic automatically.
+Drives the (CLI-less) `Font` class from PebbleOS tools/font/fontgen.py.
+
+PebbleOS v4.19.1 reverted the firmware-side baseline alignment that existed only
+in v4.18.0/v4.19.0: glyphs now render at their stored offset_top with no
+correction, so the pack itself must anchor its baselines where the paired base
+(Latin Raster Gothic) font's baseline sits. `--base-height` names that anchor
+(the base font's max_height); on top of it, glyphs are raised by the font's CJK
+descent so kanji sit ON the Latin baseline rather than dipping below it.
 
 With `--fallback-ttf`, any target codepoint the primary font lacks is rendered
 from the fallback font (BIZ UDPGothic, full JIS coverage) at the SAME max_height,
@@ -68,14 +73,23 @@ def main():
     ap.add_argument("--voffset", type=int, default=None,
                     help="shift glyphs up N px so kanji sit on the Latin baseline "
                          "(default: auto = the font's CJK descent)")
+    ap.add_argument("--base-height", type=int, default=None,
+                    help="max_height of the paired base (Latin) font. Firmware "
+                         "v4.19.1+ applies no baseline correction, so the anchor "
+                         "is baked into offset_top at build time "
+                         "(default: same as --height)")
     args = ap.parse_args()
 
     target = [int(c) for c in json.load(open(args.codepoints))["codepoints"]]
     voff = args.voffset if args.voffset is not None else _descent(args.ttf, args.height)
+    base_h = args.base_height if args.base_height is not None else args.height
+    # Total baked shift: anchor the baseline at the base font's max_height
+    # (height - base_h moves it there), then raise by the CJK descent.
+    shift = voff + (args.height - base_h)
 
     if not args.fallback_ttf:
-        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, voff)
-        print(f"wrote {args.out}: height={args.height} voffset={voff} glyphs={n}")
+        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, shift)
+        print(f"wrote {args.out}: height={args.height} base={base_h} voffset={voff} glyphs={n}")
         return
 
     # primary lacks which target codepoints?
@@ -83,16 +97,16 @@ def main():
     missing = [c for c in target if pf.get_char_index(c) == 0]
 
     if not missing:
-        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, voff)
-        print(f"wrote {args.out}: height={args.height} voffset={voff} glyphs={n} (fallback unused)")
+        n = _gen(args.ttf, args.height, target, args.out, args.max_glyph_size, args.legacy, shift)
+        print(f"wrote {args.out}: height={args.height} base={base_h} voffset={voff} glyphs={n} (fallback unused)")
         return
 
     tmp = tempfile.mkdtemp(prefix="jpfb_")
     try:
         pri = os.path.join(tmp, "primary.pbf")
         fb = os.path.join(tmp, "fallback.pbf")
-        _gen(args.ttf, args.height, target, pri, args.max_glyph_size, args.legacy, voff)
-        _gen(args.fallback_ttf, args.height, missing, fb, args.max_glyph_size, args.legacy, voff)
+        _gen(args.ttf, args.height, target, pri, args.max_glyph_size, args.legacy, shift)
+        _gen(args.fallback_ttf, args.height, missing, fb, args.max_glyph_size, args.legacy, shift)
 
         pm = extract_pbf(pri, os.path.join(tmp, "p"))
         fm = extract_pbf(fb, os.path.join(tmp, "f"))
