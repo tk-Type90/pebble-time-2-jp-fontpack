@@ -2,1680 +2,2689 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1\n"
 "Language: ja_JP\n"
-"Name: Japanese\n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
+"PO-Revision-Date: 2026-12-29 06:00+0000\n"
+"Last-Translator: Custom\n"
 "Language-Team: Japanese\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-msgid "%.*s is not responding"
-msgstr ""
-
-msgid "This app requires a newer version of the Pebble firmware."
-msgstr ""
-
-msgid "This app uses RockyJS which is no longer supported."
-msgstr ""
-
-msgid "Snooze for %d minutes"
-msgstr ""
-
-msgid "Alarm dismissed"
-msgstr ""
-
-msgid "Pair?"
-msgstr ""
-
-msgid "Snoozed"
-msgstr ""
-
-msgid "Muted"
-msgstr ""
-
-msgid "Snooze"
-msgstr ""
-
-msgid "Mute %s"
-msgstr ""
-
-msgid "Mute 1 Hour"
-msgstr ""
-
-msgid "Mute Today"
-msgstr ""
-
-msgid "Mute Always"
-msgstr ""
-
-msgid "Mute Weekends"
-msgstr ""
-
-msgid "Mute Weekdays"
-msgstr ""
-
-msgid "Dismiss All"
-msgstr ""
-
-msgid "End Quiet Time"
-msgstr ""
-
-msgid "Start Quiet Time"
-msgstr ""
-
-msgid "Call Accepted"
-msgstr ""
-
-msgid "Disconnected"
-msgstr ""
-
-msgid "Call Ended"
-msgstr ""
-
-msgid "Call Declined"
-msgstr ""
-
-msgid "Run %s instead of %s as the background app?"
-msgstr ""
-
-msgid "While your Pebble was off wakeup events occurred for:\n"
-msgstr ""
-
-msgid "Fully Charged"
-msgstr ""
-
-msgid "Charging"
-msgstr ""
-
-msgid "Powered 'til %s"
-msgstr ""
-
-msgid "Update Complete"
-msgstr ""
-
-msgid "Update Failed"
-msgstr ""
-
-msgid "Resetting..."
-msgstr ""
-
-msgid "Snooze delay set to %d minutes"
-msgstr ""
-
-msgid "Delete"
-msgstr ""
-
-msgid "Disable"
-msgstr ""
-
-msgid "Enable"
-msgstr ""
-
-msgid "Change Time"
-msgstr ""
-
-msgid "Change Days"
-msgstr ""
-
-msgid "Convert to Basic Alarm"
-msgstr ""
-
-msgid "Convert to Smart Alarm"
-msgstr ""
-
-msgid "Snooze Delay"
-msgstr ""
-
-msgid "5 minutes"
-msgstr ""
-
-msgid "10 minutes"
-msgstr ""
-
-msgid "15 minutes"
-msgstr ""
-
-msgid "30 minutes"
-msgstr ""
-
-msgid "1 hour"
-msgstr ""
-
-msgid "Check something first."
-msgstr ""
-
-msgid "New Smart Alarm"
-msgstr ""
-
-msgid "New Alarm"
-msgstr ""
-
-msgid "Wake up between"
-msgstr ""
-
-msgid "Wake up interval"
-msgstr ""
-
-msgid "Basic Alarm"
-msgstr ""
-
-msgid "Smart Alarm"
-msgstr ""
-
-msgid "Alarm Deleted"
-msgstr ""
-
-msgid "Limit reached."
-msgstr ""
-
-msgid "ON"
-msgstr ""
-
-msgid "OFF"
-msgstr ""
-
-msgid "Alarms"
-msgstr ""
-
-msgid "Not connected"
-msgstr ""
-
-msgid "No internet connection"
-msgstr ""
-
-msgid "Incompatible JS"
-msgstr ""
-
-msgid "Failed"
-msgstr ""
-
-msgid "mi"
-msgstr ""
-
-msgid "km"
-msgstr ""
-
-msgid "30 DAY AVG"
-msgstr ""
-
-msgid "CALORIES"
-msgstr ""
-
-msgid "DISTANCE"
-msgstr ""
-
-msgid "Today"
-msgstr ""
-
-msgid ": "
-msgstr ""
-
-msgid "%a: "
-msgstr ""
-
-msgid "SMTWTFS"
-msgstr ""
-
-msgid "Health requires the time to be synced. Please connect your phone."
-msgstr ""
-
-msgid "Health"
-msgstr ""
-
-msgid "Fat Burn"
-msgstr ""
-
-msgid "Endurance"
-msgstr ""
-
-msgid "Performance"
-msgstr ""
-
-msgid "TIME IN ZONES"
-msgstr ""
-
-msgid "BPM"
-msgstr ""
-
-msgid "Enable heart rate monitoring in the mobile app"
-msgstr ""
-
-msgid "30 DAY"
-msgstr ""
-
-msgid "SLEEP SESSION"
-msgstr ""
-
-msgid "DEEP SLEEP"
-msgstr ""
-
-msgid "TYPICAL %s"
-msgstr ""
-
-msgid "--°"
-msgstr ""
-
-msgid "%i° - %s"
-msgstr ""
-
-msgid "%i°"
-msgstr ""
-
-msgid "Music"
-msgstr ""
-
-msgid "Done"
-msgstr ""
-
-msgid "Clear history?"
-msgstr ""
-
-msgid "Clear All"
-msgstr ""
-
-msgid "No notifications"
-msgstr ""
-
-msgid "Notifications"
-msgstr ""
-
-msgid "Completed"
-msgstr ""
-
-msgid "Postpone"
-msgstr ""
-
-msgid "Remove"
-msgstr ""
-
-msgid "Added"
-msgstr ""
-
-msgid "Reminder"
-msgstr ""
-
-msgid "Unknown"
-msgstr ""
-
-msgid "Select Contact"
-msgstr ""
-
-msgid "Send Text"
-msgstr ""
-
-msgid "No background apps"
-msgstr ""
-
-msgid "None"
-msgstr ""
-
-msgid "Background App"
-msgstr ""
-
-msgid "<Untitled>"
-msgstr ""
-
-msgid "Pairing Instructions"
-msgstr ""
-
-msgid "%u Paired Phones"
-msgstr ""
-
-msgid "%u Paired Phone"
-msgstr ""
-
-msgid "Connected"
-msgstr ""
-
-msgid "Sharing Heart Rate ❤"
-msgstr ""
-
-msgid "Connection"
-msgstr ""
-
-msgid "Airplane Mode"
-msgstr ""
-
-msgid "Disabling..."
-msgstr ""
-
-msgid "Enabling..."
-msgstr ""
-
-msgid "Disable Airplane Mode to connect."
-msgstr ""
-
-msgid "Open the Pebble app on your phone to connect."
-msgstr ""
-
-msgid "Forget this device to pair a new device."
-msgstr ""
-
-msgid "Bluetooth"
-msgstr ""
-
-msgid "Custom"
-msgstr ""
-
-msgid "Language"
-msgstr ""
-
-msgid "Low"
-msgstr ""
-
-msgid "Medium"
-msgstr ""
-
-msgid "High"
-msgstr ""
-
-msgid "Blinding"
-msgstr ""
-
-msgid "INTENSITY"
-msgstr ""
-
-msgid "Intensity"
-msgstr ""
-
-msgid "Default"
-msgstr ""
-
-msgid "Left-Handed"
-msgstr ""
-
-msgid "Orientation"
-msgstr ""
-
-msgid "3 Seconds"
-msgstr ""
-
-msgid "5 Seconds"
-msgstr ""
-
-msgid "8 Seconds"
-msgstr ""
-
-msgid "TIMEOUT"
-msgstr ""
-
-msgid "Timeout"
-msgstr ""
-
-msgid "Double Tap"
-msgstr ""
-
-msgid "Tap"
-msgstr ""
-
-msgid "Off"
-msgstr ""
-
-msgid "WAKE ON TOUCH"
-msgstr ""
-
-msgid "Wake on touch"
-msgstr ""
-
-msgid "Centered"
-msgstr ""
-
-msgid "Scaled (Nearest)"
-msgstr ""
-
-msgid "Scaled (Bilinear)"
-msgstr ""
-
-msgid "Legacy App Display"
-msgstr ""
-
-msgid "Backlight"
-msgstr ""
-
-msgid "On"
-msgstr ""
-
-msgid "Wake on motion"
-msgstr ""
-
-msgid "Ambient Sensor"
-msgstr ""
-
-msgid "Dynamic Backlight"
-msgstr ""
-
-msgid "Max Intensity"
-msgstr ""
-
-msgid "Touch"
-msgstr ""
-
-msgid "Legacy Apps"
-msgstr ""
-
-msgid "Scaled"
-msgstr ""
-
-msgid "Display"
-msgstr ""
-
-msgid "Perform factory reset?"
-msgstr ""
-
-msgid "Kilometers"
-msgstr ""
-
-msgid "Miles"
-msgstr ""
-
-msgid "10 Minutes"
-msgstr ""
-
-msgid "30 Minutes"
-msgstr ""
-
-msgid "1 Hour"
-msgstr ""
-
-msgid "Disabled"
-msgstr ""
-
-msgid "HR Monitoring"
-msgstr ""
-
-msgid "Health Tracking"
-msgstr ""
-
-msgid "Distance Unit"
-msgstr ""
-
-msgid "HR During Activity"
-msgstr ""
-
-msgid "Allow All Notifications"
-msgstr ""
-
-msgid "Allow Phone Calls Only"
-msgstr ""
-
-msgid "Mute All Notifications"
-msgstr ""
-
-msgid "Filter"
-msgstr ""
-
-msgid "Smaller"
-msgstr ""
-
-msgid "Larger"
-msgstr ""
-
-msgid "Text Size"
-msgstr ""
-
-msgid "15 Seconds"
-msgstr ""
-
-msgid "30 Seconds"
-msgstr ""
-
-msgid "1 Minute"
-msgstr ""
-
-msgid "3 Minutes"
-msgstr ""
-
-msgid "Classic"
-msgstr ""
-
-msgid "Flat Black"
-msgstr ""
-
-msgid "Banner Style"
-msgstr ""
-
-msgid "Beginning"
-msgstr ""
-
-msgid "End"
-msgstr ""
-
-msgid "Vibe Timing"
-msgstr ""
-
-msgid "Tap Up"
-msgstr ""
-
-msgid "Tap Down"
-msgstr ""
-
-msgid "Hold Up"
-msgstr ""
-
-msgid "Hold Center"
-msgstr ""
-
-msgid "Hold Down"
-msgstr ""
-
-msgid "Hold Back"
-msgstr ""
-
-msgid "Quick Launch"
-msgstr ""
-
-msgid "Quiet All Notifications"
-msgstr ""
-
-msgid "Allow Phone Calls"
-msgstr ""
-
-msgid "Show"
-msgstr ""
-
-msgid "Hide"
-msgstr ""
-
-msgid "Change Schedule"
-msgstr ""
-
-msgid "Manual"
-msgstr ""
-
-msgid "Calendar Aware"
-msgstr ""
-
-msgid "Enabled"
-msgstr ""
-
-msgid "Weekdays"
-msgstr ""
-
-msgid "Weekends"
-msgstr ""
-
-msgid "Interruptions"
-msgstr ""
-
-msgid "Motion Backlight"
-msgstr ""
-
-msgid "Mute Speaker"
-msgstr ""
-
-msgid "Quiet Time"
-msgstr ""
-
-msgid "You're all set"
-msgstr ""
-
-msgid "Forget"
-msgstr ""
-
-msgid "Stop Sharing Heart Rate"
-msgstr ""
-
-msgid "Settings"
-msgstr ""
-
-msgid "Information"
-msgstr ""
-
-msgid "Certification"
-msgstr ""
-
-msgid "Stand-By Mode"
-msgstr ""
-
-msgid "Debugging"
-msgstr ""
-
-msgid "Shut Down"
-msgstr ""
-
-msgid "Factory Reset"
-msgstr ""
-
-msgid "BT Address"
-msgstr ""
-
-msgid "Firmware"
-msgstr ""
-
-msgid "Recovery"
-msgstr ""
-
-msgid "Bootloader"
-msgstr ""
-
-msgid "Hardware"
-msgstr ""
-
-msgid "Serial"
-msgstr ""
-
-msgid "Uptime"
-msgstr ""
-
-msgid "Legal"
-msgstr ""
-
-msgid "Core dump and reboot?"
-msgstr ""
-
-msgid "Very Low"
-msgstr ""
-
-msgid "Medium-Low"
-msgstr ""
-
-msgid "Medium-High"
-msgstr ""
-
-msgid "Very High"
-msgstr ""
-
-msgid "Motion Sensitivity"
-msgstr ""
-
-msgid "High performance"
-msgstr ""
-
-msgid "Low power"
-msgstr ""
-
-msgid "Power Mode"
-msgstr ""
-
-msgid "CoreDump now"
-msgstr ""
-
-msgid "CoreDump shortcut"
-msgstr ""
-
-msgid "ALS Threshold"
-msgstr ""
-
-msgid "Dyn BL Min Threshold"
-msgstr ""
-
-msgid "Shake Log Info"
-msgstr ""
-
-msgid "Vibe Log Info"
-msgstr ""
-
-msgid "Compact Settings DBs"
-msgstr ""
-
-msgid "10 back-button presses"
-msgstr ""
-
-msgid "PebbleOS developers only!"
-msgstr ""
-
-msgid "See details..."
-msgstr ""
-
-msgid "Do you want to shut down?"
-msgstr ""
-
-msgid "System"
-msgstr ""
-
-msgid "Accent Color"
-msgstr ""
-
-msgid "Themes"
-msgstr ""
-
-msgid "Timezone"
-msgstr ""
-
-msgid "Set Time"
-msgstr ""
-
-msgid "Set Date"
-msgstr ""
-
-msgid "Time Source"
-msgstr ""
-
-msgid "Automatic"
-msgstr ""
-
-msgid "Time Format"
-msgstr ""
-
-msgid "24h"
-msgstr ""
-
-msgid "12h"
-msgstr ""
-
-msgid "Timezone Source"
-msgstr ""
-
-msgid "Date & Time"
-msgstr ""
-
-msgid "Start Time"
-msgstr ""
-
-msgid "5 Min Before"
-msgstr ""
-
-msgid "10 Min Before"
-msgstr ""
-
-msgid "15 Min Before"
-msgstr ""
-
-msgid "30 Min Before"
-msgstr ""
-
-msgid "Timing"
-msgstr ""
-
-msgid "Quick View"
-msgstr ""
-
-msgid "Appears on your watchface when an event is about to start."
-msgstr ""
-
-msgid "Timeline"
-msgstr ""
-
-msgid "Incoming Calls"
-msgstr ""
-
-msgid "Hourly Notice"
-msgstr ""
-
-msgid "On Disconnect"
-msgstr ""
-
-msgid "Sounds & Haptics"
-msgstr ""
-
-msgid "Vibrations"
-msgstr ""
-
-msgid "No events"
-msgstr ""
-
-msgid "Timeline Future"
-msgstr ""
-
-msgid "Timeline Past"
-msgstr ""
-
-msgid "Turn On Airplane Mode?"
-msgstr ""
-
-msgid "Turn Off Airplane Mode?"
-msgstr ""
-
-msgid "Turn On Backlight?"
-msgstr ""
-
-msgid "Turn Off Backlight?"
-msgstr ""
-
-msgid "Backlight On"
-msgstr ""
-
-msgid "Backlight Off"
-msgstr ""
-
-msgid "Turn On Motion Backlight?"
-msgstr ""
-
-msgid "Turn Off Motion Backlight?"
-msgstr ""
-
-msgid "Active"
-msgstr ""
-
-msgid "Watchfaces"
-msgstr ""
-
-msgid "--° / --°"
-msgstr ""
-
-msgid "%i° / --°"
-msgstr ""
-
-msgid "--° / %i°"
-msgstr ""
-
-msgid "%i° / %i°"
-msgstr ""
-
-msgid "TOMORROW"
-msgstr ""
-
-msgid "Weather"
-msgstr ""
-
-msgid "FAT BURN"
-msgstr ""
-
-msgid "ENDURANCE"
-msgstr ""
-
-msgid "PERFORMANCE"
-msgstr ""
-
-msgid "HEART RATE"
-msgstr ""
-
-msgid "DURATION"
-msgstr ""
-
-msgid "AVG PACE"
-msgstr ""
-
-msgid "AVG PACE (/MI)"
-msgstr ""
-
-msgid "AVG PACE (/KM)"
-msgstr ""
-
-msgid "PACE"
-msgstr ""
-
-msgid "PACE (/MI)"
-msgstr ""
-
-msgid "PACE (/KM)"
-msgstr ""
-
-msgid "SPEED"
-msgstr ""
-
-msgid "SPEED (MPH)"
-msgstr ""
-
-msgid "SPEED (KM/H)"
-msgstr ""
-
-msgid "DISTANCE (MI)"
-msgstr ""
-
-msgid "DISTANCE (KM)"
-msgstr ""
-
-msgid "STEPS"
-msgstr ""
-
-msgid "MPH"
-msgstr ""
-
-msgid "KM/H"
-msgstr ""
-
-msgid "End Workout?"
-msgstr ""
-
-msgid "Sports"
-msgstr ""
-
-msgid "Dismiss"
-msgstr ""
-
-msgid "End Workout"
-msgstr ""
-
-msgid "Open Workout"
-msgstr ""
-
-msgid "Workout"
-msgstr ""
-
-msgid "Walk"
-msgstr ""
-
-msgid "Run"
-msgstr ""
-
-msgid "Workout requires the time to be synced. Please connect your phone."
-msgstr ""
-
-msgid "Enable Pebble Health in the mobile app to track workouts"
-msgstr ""
-
-msgid "%d BPM"
-msgstr ""
-
-msgid "%d,%03d"
-msgstr ""
-
-msgid "%d"
-msgstr ""
-
-msgid "Standard - Low"
-msgstr ""
-
-msgid "Standard - High"
-msgstr ""
-
-msgid "Pulse"
-msgstr ""
-
-msgid "Nudge Nudge"
-msgstr ""
-
-msgid "Jackhammer"
-msgstr ""
-
-msgid "Gentle"
-msgstr ""
-
-msgid "I feel fabulous!"
-msgstr ""
-
-msgid "About average"
-msgstr ""
-
-msgid "I'm still tired"
-msgstr ""
-
-msgid "Awesome!"
-msgstr ""
-
-msgid "Keep it up!"
-msgstr ""
-
-msgid "We'll get there!"
-msgstr ""
-
-msgid "I feel great!"
-msgstr ""
-
-msgid "About the same"
-msgstr ""
-
-msgid "Not feeling it"
-msgstr ""
-
-msgid "Activity Summary"
-msgstr ""
-
-msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
-msgstr ""
-
-msgid "GREAT DAY TODAY"
-msgstr ""
-
-msgid "You're being consistent and that's important, keep at it!"
-msgstr ""
-
-msgid "CONSISTENT!"
-msgstr ""
-
-msgid "Resting is fine, but try to recover and step it up tomorrow!"
-msgstr ""
-
-msgid "NOT VERY ACTIVE"
-msgstr ""
-
-msgid "Sleep Summary"
-msgstr ""
-
-msgid "You had a good night! Feel the energy 😃"
-msgstr ""
-
-msgid "It's great that you're keeping a consistent sleep routine!"
-msgstr ""
-
-msgid "A good night's sleep goes a long way! Try to get more hours tonight."
-msgstr ""
-
-msgid "Open App"
-msgstr ""
-
-msgid "BELOW AVG"
-msgstr ""
-
-msgid "Below avg"
-msgstr ""
-
-msgid "ON AVG"
-msgstr ""
-
-msgid "On avg"
-msgstr ""
-
-msgid "ABOVE AVG"
-msgstr ""
-
-msgid "Above avg"
-msgstr ""
-
-msgid "%H:%M"
-msgstr ""
-
-msgid "%l:%M%p"
-msgstr ""
-
-msgid "%uH %uM Sleep"
-msgstr ""
-
-msgid "Nap Time"
-msgstr ""
-
-msgid "%s of sleep"
-msgstr ""
-
-msgid "YOU NAPPED"
-msgstr ""
-
-msgid "Of napping"
-msgstr ""
-
-msgid "%s - %s"
-msgstr ""
-
-msgid "I need more"
-msgstr ""
-
-msgid "Aren't naps great? You knocked out for %dH %dM!"
-msgstr ""
-
-msgid "I didn't nap!?"
-msgstr ""
-
-msgid "Open Pin"
-msgstr ""
-
-msgid "Good job! You walked %d steps today–do it again tomorrow."
-msgstr ""
-
-msgid "You walked %d steps today. Good news is the sky's the limit!"
-msgstr ""
-
-msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
-msgstr ""
-
-msgid "%u Steps"
-msgstr ""
-
-msgid "Didn’t that walk feel good?"
-msgstr ""
-
-msgid "Way to keep it active!"
-msgstr ""
-
-msgid "You got the moves!"
-msgstr ""
-
-msgid "Gettin' your step on?"
-msgstr ""
-
-msgid "Feelin' hot? Cause you're on 🔥"
-msgstr ""
-
-msgid "Hey lightning bolt, way to go!"
-msgstr ""
-
-msgid "You're a machine!"
-msgstr ""
-
-msgid "Hey speedster, we can barely keep up!"
-msgstr ""
-
-msgid "Way to show us what you're made of 👊"
-msgstr ""
-
-msgid "Workin' up a sweat?"
-msgstr ""
-
-msgid "Well done 💪"
-msgstr ""
-
-msgid "Endorphin rush?"
-msgstr ""
-
-msgid "Can't stop, won't stop 👊"
-msgstr ""
-
-msgid "Keepin' that heart healthy! ❤"
-msgstr ""
-
-msgid "%d Min"
-msgstr ""
-
-msgid "Avg Pace"
-msgstr ""
-
-msgid "Distance"
-msgstr ""
-
-msgid "Steps"
-msgstr ""
-
-msgid "Active Calories"
-msgstr ""
-
-msgid "Avg HR"
-msgstr ""
-
-msgid "%dH"
-msgstr ""
-
-msgid "%dM"
-msgstr ""
-
-msgid "%d:%d"
-msgstr ""
-
-msgid "h"
-msgstr ""
-
-msgid " "
-msgstr ""
-
-msgid "min"
-msgstr ""
-
-msgid "%d.%d"
-msgstr ""
-
-msgid "Alarm"
-msgstr ""
-
-msgid "EVERY DAY"
-msgstr ""
-
-msgid "Every Day"
-msgstr ""
-
-msgid "WEEKDAYS"
-msgstr ""
-
-msgid "WEEKENDS"
-msgstr ""
-
-msgid "ONCE"
-msgstr ""
-
-msgid "Once"
-msgstr ""
-
-msgid "CUSTOM"
-msgstr ""
-
-msgid "Sun"
-msgstr ""
-
-msgid "Mon"
-msgstr ""
-
-msgid "Tue"
-msgstr ""
-
-msgid "Wed"
-msgstr ""
-
-msgid "Thu"
-msgstr ""
-
-msgid "Fri"
-msgstr ""
-
-msgid "Sat"
-msgstr ""
-
-msgid "Sundays"
-msgstr ""
-
-msgid "Mondays"
-msgstr ""
-
-msgid "Tuesdays"
-msgstr ""
-
-msgid "Wednesdays"
-msgstr ""
-
-msgid "Thursdays"
-msgstr ""
-
-msgid "Fridays"
-msgstr ""
-
-msgid "Saturdays"
-msgstr ""
-
-msgid "Edit"
-msgstr ""
-
-msgid "%R"
-msgstr ""
-
-msgid "%l:%M"
-msgstr ""
-
-msgid "%p"
-msgstr ""
-
-msgid "All day"
-msgstr ""
-
-msgid "Now"
-msgstr ""
-
-msgid " MIN. TO"
-msgstr ""
-
-msgid "Yesterday"
-msgstr ""
-
-msgid "Tomorrow"
-msgstr ""
-
-msgid "%A"
-msgstr ""
-
-msgid "%B %d"
-msgstr ""
-
-msgid "%l:%M %p"
-msgstr ""
-
-msgid "Yesterday, %l:%M %p"
-msgstr ""
-
-msgid "Yesterday, %R"
-msgstr ""
-
-msgid "%b %e, %l:%M %p"
-msgstr ""
-
-msgid "%B %e"
-msgstr ""
-
-msgid "%b %e, %R"
-msgstr ""
-
-msgid "%a, %l:%M %p"
-msgstr ""
-
-msgid "%a, %R"
-msgstr ""
-
-msgid "%lu H AGO"
-msgstr ""
-
-msgid "An hour ago"
-msgstr ""
-
-msgid "%lu hours ago"
-msgstr ""
-
-msgid "%lu MIN AGO"
-msgstr ""
-
-msgid "%lu minute ago"
-msgstr ""
-
-msgid "%lu minutes ago"
-msgstr ""
-
-msgid "NOW"
-msgstr ""
-
-msgid "IN %lu MIN"
-msgstr ""
-
-msgid "In %lu minute"
-msgstr ""
-
-msgid "In %lu minutes"
-msgstr ""
-
-msgid "IN %lu H"
-msgstr ""
-
-msgid "In %lu hour"
-msgstr ""
-
-msgid "In %lu hours"
-msgstr ""
-
-msgid "%m/%d"
-msgstr ""
-
-msgid "%b "
-msgstr ""
-
-msgid "%B "
-msgstr ""
-
-msgid "%e"
-msgstr ""
-
-msgid "this morning"
-msgstr ""
-
-msgid "this afternoon"
-msgstr ""
-
-msgid "this evening"
-msgstr ""
-
-msgid "tonight"
-msgstr ""
-
-msgid "tomorrow morning"
-msgstr ""
-
-msgid "tomorrow afternoon"
-msgstr ""
-
-msgid "tomorrow evening"
-msgstr ""
-
-msgid "tomorrow night"
-msgstr ""
-
-msgid "the day after tomorrow"
-msgstr ""
-
-msgid "the foreseeable future"
-msgstr ""
-
-msgid "sent an attachment"
-msgstr ""
-
-msgid "Call Back"
-msgstr ""
-
-msgid "Calendar Aware enables Quiet Time automatically during calendar events."
-msgstr ""
-
-msgid "Start Quiet Time?"
-msgstr ""
-
-msgid "End Quiet Time?"
-msgstr ""
-
-msgid " - "
-msgstr ""
-
-msgid "All Day"
-msgstr ""
-
-msgid "Recurring"
-msgstr ""
-
-msgid "STARTS "
-msgstr ""
-
-msgid "Broadcaster"
-msgstr ""
-
-msgid "Can't connect. Relaunch Pebble Time app on phone."
-msgstr ""
-
-msgid "Removed"
-msgstr ""
-
-msgid "Dismissed"
-msgstr ""
-
-msgid "Deleted"
-msgstr ""
-
-msgid "Thanks!"
-msgstr ""
-
-msgid "Calendar"
-msgstr ""
-
-msgid "Reminders"
-msgstr ""
-
-msgid "Intercom"
-msgstr ""
-
-msgid "Ok"
-msgstr ""
-
-msgid "Yes"
-msgstr ""
-
-msgid "No"
-msgstr ""
-
-msgid "Call me"
-msgstr ""
-
-msgid "Call you later"
-msgstr ""
-
-msgid "Reply with Voice"
-msgstr ""
-
-msgid "Voice"
-msgstr ""
-
-msgid "Canned messages"
-msgstr ""
-
-msgid "Emoji"
-msgstr ""
-
-msgid "In 15 minutes"
-msgstr ""
-
-msgid "Later today"
-msgstr ""
-
-msgid "Last updated"
-msgstr ""
-
-msgid "Standard - Medium"
-msgstr ""
-
+msgctxt "MonthAbbr"
 msgid "Jan"
-msgstr ""
+msgstr "1月"
 
+msgctxt "MonthAbbr"
 msgid "Feb"
-msgstr ""
+msgstr "2月"
 
+msgctxt "MonthAbbr"
 msgid "Mar"
-msgstr ""
+msgstr "3月"
 
+msgctxt "MonthAbbr"
 msgid "Apr"
-msgstr ""
+msgstr "4月"
 
+msgctxt "MonthAbbr"
 msgid "May"
-msgstr ""
+msgstr "5月"
 
+msgctxt "MonthAbbr"
 msgid "Jun"
-msgstr ""
+msgstr "6月"
 
+msgctxt "MonthAbbr"
 msgid "Jul"
-msgstr ""
+msgstr "7月"
 
+msgctxt "MonthAbbr"
 msgid "Aug"
-msgstr ""
+msgstr "8月"
 
+msgctxt "MonthAbbr"
 msgid "Sep"
-msgstr ""
+msgstr "9月"
 
+msgctxt "MonthAbbr"
 msgid "Oct"
-msgstr ""
+msgstr "10月"
 
+msgctxt "MonthAbbr"
 msgid "Nov"
-msgstr ""
+msgstr "11月"
 
+msgctxt "MonthAbbr"
 msgid "Dec"
-msgstr ""
+msgstr "12月"
 
 msgid "January"
-msgstr ""
+msgstr "1月"
 
 msgid "February"
-msgstr ""
+msgstr "2月"
 
 msgid "March"
-msgstr ""
+msgstr "3月"
 
 msgid "April"
-msgstr ""
+msgstr "4月"
+
+msgid "May"
+msgstr "5月"
 
 msgid "June"
-msgstr ""
+msgstr "6月"
 
 msgid "July"
-msgstr ""
+msgstr "7月"
 
 msgid "August"
-msgstr ""
+msgstr "8月"
 
 msgid "September"
-msgstr ""
+msgstr "9月"
 
 msgid "October"
-msgstr ""
+msgstr "10月"
 
 msgid "November"
-msgstr ""
+msgstr "11月"
 
 msgid "December"
-msgstr ""
+msgstr "12月"
+
+msgid "Sun"
+msgstr "日"
+
+msgid "Mon"
+msgstr "月"
+
+msgid "Tue"
+msgstr "火"
+
+msgid "Wed"
+msgstr "水"
+
+msgid "Thu"
+msgstr "木"
+
+msgid "Fri"
+msgstr "金"
+
+msgid "Sat"
+msgstr "土"
 
 msgid "Sunday"
-msgstr ""
+msgstr "日曜日"
 
 msgid "Monday"
-msgstr ""
+msgstr "月曜日"
 
 msgid "Tuesday"
-msgstr ""
+msgstr "火曜日"
 
 msgid "Wednesday"
-msgstr ""
+msgstr "水曜日"
 
 msgid "Thursday"
-msgstr ""
+msgstr "木曜日"
 
 msgid "Friday"
-msgstr ""
+msgstr "金曜日"
 
 msgid "Saturday"
-msgstr ""
+msgstr "土曜日"
 
 msgid "%H:%M:%S"
-msgstr ""
+msgstr "%H:%M:%S"
 
 msgid "%m/%d/%y"
-msgstr ""
+msgstr "%y/%m/%d"
 
 msgid "%a %b %e %H:%M:%S %Y"
-msgstr ""
+msgstr "%Y/%m/%d(%a) %H:%M:%S"
 
 msgid "%I:%M:%S %p"
-msgstr ""
+msgstr "%p %I:%M:%S"
 
 msgid "AM"
-msgstr ""
+msgstr "午前"
 
 msgid "PM"
-msgstr ""
+msgstr "午後"
 
 msgid "am"
-msgstr ""
+msgstr "午前"
 
 msgid "pm"
-msgstr ""
+msgstr "午後"
 
+msgctxt "TmplStringSep"
 msgid ":"
-msgstr ""
+msgstr ":"
 
+msgctxt "TmplStringSep"
+msgid " "
+msgstr " "
+
+msgctxt "TmplStringSep"
 msgid ", "
-msgstr ""
+msgstr "、"
 
+msgctxt "TmplStringSep"
 msgid ", and "
-msgstr ""
+msgstr "、"
 
+msgctxt "TmplStringSing"
 msgid " sec"
-msgstr ""
+msgstr "秒"
 
+msgctxt "TmplStringPlur"
+msgid " sec"
+msgstr "秒"
+
+msgctxt "TmplStringMany"
+msgid " sec"
+msgstr "秒"
+
+msgctxt "TmplStringSing"
 msgid " second"
-msgstr ""
+msgstr "秒"
 
+msgctxt "TmplStringPlur"
 msgid " seconds"
-msgstr ""
+msgstr "秒"
 
+msgctxt "TmplStringMany"
+msgid " seconds"
+msgstr "秒"
+
+msgctxt "TmplStringSing"
 msgid " min"
-msgstr ""
+msgstr "分"
 
+msgctxt "TmplStringPlur"
+msgid " min"
+msgstr "分"
+
+msgctxt "TmplStringMany"
+msgid " min"
+msgstr "分"
+
+msgctxt "TmplStringSing"
 msgid " minute"
-msgstr ""
+msgstr "分"
 
+msgctxt "TmplStringPlur"
 msgid " minutes"
-msgstr ""
+msgstr "分"
 
+msgctxt "TmplStringMany"
+msgid " minutes"
+msgstr "分"
+
+msgctxt "TmplStringSing"
 msgid " hr"
-msgstr ""
+msgstr "時間"
 
+msgctxt "TmplStringPlur"
+msgid " hr"
+msgstr "時間"
+
+msgctxt "TmplStringMany"
+msgid " hr"
+msgstr "時間"
+
+msgctxt "TmplStringSing"
 msgid " hour"
-msgstr ""
+msgstr "時間"
 
+msgctxt "TmplStringPlur"
 msgid " hours"
-msgstr ""
+msgstr "時間"
 
+msgctxt "TmplStringMany"
+msgid " hours"
+msgstr "時間"
+
+msgctxt "TmplStringSing"
 msgid " d"
-msgstr ""
+msgstr "日"
 
+msgctxt "TmplStringPlur"
+msgid " d"
+msgstr "日"
+
+msgctxt "TmplStringMany"
+msgid " d"
+msgstr "日"
+
+msgctxt "TmplStringSing"
 msgid " day"
-msgstr ""
+msgstr "日"
 
+msgctxt "TmplStringPlur"
 msgid " days"
-msgstr ""
+msgstr "日"
 
+msgctxt "TmplStringMany"
+msgid " days"
+msgstr "日"
+
+msgctxt "TmplStringSing"
 msgid " mo"
-msgstr ""
+msgstr "ヶ月"
 
+msgctxt "TmplStringPlur"
+msgid " mo"
+msgstr "ヶ月"
+
+msgctxt "TmplStringMany"
+msgid " mo"
+msgstr "ヶ月"
+
+msgctxt "TmplStringSing"
 msgid " month"
-msgstr ""
+msgstr "ヶ月"
 
+msgctxt "TmplStringPlur"
 msgid " months"
-msgstr ""
+msgstr "ヶ月"
 
+msgctxt "TmplStringMany"
+msgid " months"
+msgstr "ヶ月"
+
+msgctxt "TmplStringSing"
 msgid " yr"
-msgstr ""
+msgstr "年"
 
+msgctxt "TmplStringPlur"
+msgid " yr"
+msgstr "年"
+
+msgctxt "TmplStringMany"
+msgid " yr"
+msgstr "年"
+
+msgctxt "TmplStringSing"
 msgid " year"
-msgstr ""
+msgstr "年"
 
+msgctxt "TmplStringPlur"
 msgid " years"
-msgstr ""
+msgstr "年"
+
+msgctxt "TmplStringMany"
+msgid " years"
+msgstr "年"
+
+msgid "Every Day"
+msgstr "毎日"
+
+msgid "Weekdays"
+msgstr "平日"
+
+msgid "Weekends"
+msgstr "週末"
+
+msgid "Custom"
+msgstr "カスタム"
+
+msgid "Just Once"
+msgstr "1回のみ"
+
+msgid "Check something first."
+msgstr "先に項目を選んでください。"
 
 msgid "Check bluetooth connection"
-msgstr ""
+msgstr "Bluetooth接続を確認"
 
 msgid "Start"
-msgstr ""
+msgstr "開始"
+
+msgid "End"
+msgstr "終了"
 
 msgid "Dictation is not available."
-msgstr ""
+msgstr "音声入力は利用できません。"
 
 msgid "Error occurred. Try again."
-msgstr ""
+msgstr "エラーが発生しました。再試行してください。"
+
+msgid "No internet connection"
+msgstr "ネット未接続"
 
 msgid "Enable voice in the settings page of the Pebble app."
-msgstr ""
+msgstr "Pebbleアプリの設定で音声を有効にしてください。"
 
 msgid "Missed that. Try again."
-msgstr ""
+msgstr "聞き取れませんでした。もう一度お試しください。"
+
+msgid "Retrying"
+msgstr "再試行中"
+
+msgid "Retrying offline"
+msgstr "オフライン再試行中"
 
 msgid "Listening"
-msgstr ""
+msgstr "聞き取り中"
+
+msgid "Update Complete"
+msgstr "更新完了"
+
+msgid "Update Failed"
+msgstr "更新失敗"
+
+msgid "Resetting..."
+msgstr "リセット中..."
+
+msgid "Decline dialog."
+msgstr "拒否ダイアログ。"
+
+msgid "Snooze delay set to %d minutes"
+msgstr "スヌーズ間隔を%d分に設定"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Disable"
+msgstr "無効にする"
+
+msgid "Enable"
+msgstr "有効にする"
+
+msgid "Change Time"
+msgstr "時刻を変更"
+
+msgid "Change Days"
+msgstr "曜日を変更"
+
+msgid "Convert to Basic Alarm"
+msgstr "通常アラームに変更"
+
+msgid "Convert to Smart Alarm"
+msgstr "スマートアラームに変更"
+
+msgid "Sound"
+msgstr "サウンド"
+
+msgid "Vibration: On"
+msgstr "バイブ: オン"
+
+msgid "Vibration: Off"
+msgstr "バイブ: オフ"
+
+msgid "Snooze Delay"
+msgstr "スヌーズ間隔"
+
+msgid "5 minutes"
+msgstr "5分"
+
+msgid "10 minutes"
+msgstr "10分"
+
+msgid "15 minutes"
+msgstr "15分"
+
+msgid "30 minutes"
+msgstr "30分"
+
+msgid "1 hour"
+msgstr "1時間"
+
+msgctxt "AlarmSound"
+msgid "Off"
+msgstr "オフ"
+
+msgid "New Smart Alarm"
+msgstr "新規スマートアラーム"
+
+msgid "New Alarm"
+msgstr "新規アラーム"
+
+msgid "Wake up between"
+msgstr "起床時間帯"
+
+msgid "Wake up interval"
+msgstr "起床幅"
+
+msgid "Basic Alarm"
+msgstr "通常アラーム"
+
+msgid "Smart Alarm"
+msgstr "スマートアラーム"
+
+msgid "Alarm Deleted"
+msgstr "アラーム削除済み"
+
+msgid "Limit reached."
+msgstr "上限に達しました。"
+
+msgid "ON"
+msgstr "オン"
+
+msgid "OFF"
+msgstr "オフ"
+
+msgid "Let us wake you in your lightest sleep so you're fully refreshed! Smart Alarm wakes you up to 30min before your alarm."
+msgstr "眠りの浅いタイミングで起こします。設定時刻の最大30分前から作動します。"
+
+msgid "Alarms"
+msgstr "アラーム"
+
+msgid "Not connected"
+msgstr "未接続"
+
+msgid "No internet\nconnection"
+msgstr "ネット\n未接続"
+
+msgid "Incompatible JS"
+msgstr "非対応JS"
+
+msgid "Failed"
+msgstr "失敗"
+
+msgid "kcal"
+msgstr "kcal"
+
+msgid "mi"
+msgstr "mi"
+
+msgid "km"
+msgstr "km"
+
+msgid "30 DAY AVG"
+msgstr "30日平均"
+
+msgid "CALORIES"
+msgstr "カロリー"
+
+msgid "DISTANCE"
+msgstr "距離"
+
+msgid "TOTAL"
+msgstr "合計"
+
+msgid "Today"
+msgstr "今日"
+
+msgid ": "
+msgstr ": "
+
+msgid "%a: "
+msgstr "%a: "
+
+msgid "SMTWTFS"
+msgstr "SMTWTFS"
+
+msgid "Psst! Want smart tips about your activity and sleep? You can enable Insights in the mobile app."
+msgstr "活動や睡眠のアドバイスを見るには、スマホアプリでインサイトを有効にしてください。"
+
+msgid "Track your steps, sleep, and more! Enable Pebble Health in the mobile app."
+msgstr "歩数や睡眠を記録しましょう。スマホアプリでPebble Healthを有効にしてください。"
+
+msgid "Health requires the time to be synced. Please connect your phone."
+msgstr "ヘルスの利用には時刻同期が必要です。スマホに接続してください。"
+
+msgid "Health"
+msgstr "ヘルス"
+
+msgid "%k"
+msgstr "%k"
+
+msgid "%l%p"
+msgstr "%l%p"
+
+msgid "%l"
+msgstr "%l"
+
+msgid "%d–%d BPM"
+msgstr "%d-%d BPM"
+
+msgid "Fat Burn"
+msgstr "脂肪燃焼"
+
+msgid "Endurance"
+msgstr "有酸素"
+
+msgid "Performance"
+msgstr "高強度"
+
+msgid "TODAY'S RANGE"
+msgstr "今日の範囲"
+
+msgid "TIME IN ZONES"
+msgstr "ゾーン別時間"
+
+msgid "BPM"
+msgstr "BPM"
+
+msgid "Enable heart rate monitoring in the mobile app"
+msgstr "スマホアプリで心拍測定を有効にしてください"
+
+msgid "SLEEP SESSION"
+msgstr "睡眠時間"
+
+msgid "DEEP SLEEP"
+msgstr "深い睡眠"
+
+msgid "30 DAY"
+msgstr "30日間"
+
+msgid "No sleep data,\nwear your watch\nto sleep"
+msgstr "睡眠データなし\n着けて寝ると\n記録されます"
+
+msgid "TYPICAL %s"
+msgstr "平均 %s"
+
+msgid "--°"
+msgstr "--°"
+
+msgid "%i° - %s"
+msgstr "%i° - %s"
+
+msgid "%i°"
+msgstr "%i°"
+
+msgid "START PLAYBACK\nON YOUR PHONE"
+msgstr "スマホで再生を\n開始してください"
+
+msgid "Music"
+msgstr "音楽"
+
+msgid "Done"
+msgstr "完了"
+
+msgid "Clear history?"
+msgstr "履歴を消去しますか?"
+
+msgid "%s (%u)"
+msgstr "%s (%u)"
+
+msgid "Clear All"
+msgstr "すべて消去"
+
+msgid "No notifications"
+msgstr "通知はありません"
+
+msgid "Notifications"
+msgstr "通知"
+
+msgid "Clear Notification History"
+msgstr "通知履歴を消去"
+
+msgid "Nothing"
+msgstr "なし"
+
+msgid "Completed"
+msgstr "完了"
+
+msgid "Postpone"
+msgstr "延期"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Added"
+msgstr "追加済み"
+
+msgid "Reminder"
+msgstr "リマインダー"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Select Contact"
+msgstr "連絡先を選択"
+
+msgid "Add contacts in\nmobile app"
+msgstr "スマホアプリで\n連絡先を追加"
+
+msgid "Send Text"
+msgstr "メッセージ送信"
+
+msgid "No background apps"
+msgstr "バックグラウンドアプリなし"
+
+msgid "None"
+msgstr "なし"
+
+msgid "Background App"
+msgstr "バックグラウンド"
+
+msgid "<Untitled>"
+msgstr "<名称未設定>"
+
+msgid "Pairing Instructions"
+msgstr "ペアリング手順"
+
+msgid "%u Paired Phones"
+msgstr "接続済みスマホ %u台"
+
+msgid "%u Paired Phone"
+msgstr "接続済みスマホ %u台"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "Forget this device to pair a new device."
+msgstr "新しい端末とペアリングするにはこの端末を解除してください。"
+
+msgid "Disable Airplane Mode to connect."
+msgstr "接続するには機内モードをオフにしてください。"
+
+msgid "Open the Pebble app on your phone to connect."
+msgstr "スマホのPebbleアプリを開いて接続してください。"
+
+msgid "Connection"
+msgstr "接続状態"
+
+msgid "Airplane Mode"
+msgstr "機内モード"
+
+msgid "Disabling..."
+msgstr "オフにしています..."
+
+msgid "Enabling..."
+msgstr "オンにしています..."
+
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+msgid "Remember to also forget your Pebble's Bluetooth connection from your phone."
+msgstr "スマホ側のBluetooth設定からもPebbleの登録を解除してください。"
+
+msgid "Off"
+msgstr "オフ"
+
+msgid "On"
+msgstr "オン"
+
+msgid "Schedule"
+msgstr "スケジュール"
+
+msgid "DARK MODE"
+msgstr "ダークモード"
+
+msgid "Dark Mode"
+msgstr "ダークモード"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Smaller"
+msgstr "小"
+
+msgctxt "TextSize"
+msgid "Default"
+msgstr "標準"
+
+msgid "Larger"
+msgstr "大"
+
+msgid "Text Size"
+msgstr "文字サイズ"
+
+msgid "Low"
+msgstr "低"
+
+msgid "Medium"
+msgstr "中"
+
+msgid "High"
+msgstr "高"
+
+msgid "Blinding"
+msgstr "最大"
+
+msgid "INTENSITY"
+msgstr "明るさ"
+
+msgid "Intensity"
+msgstr "明るさ"
+
+msgctxt "Orientation"
+msgid "Default"
+msgstr "標準"
+
+msgid "Left-Handed"
+msgstr "左手用(反転)"
+
+msgid "Orientation"
+msgstr "画面の向き"
+
+msgid "3 Seconds"
+msgstr "3秒"
+
+msgid "5 Seconds"
+msgstr "5秒"
+
+msgid "8 Seconds"
+msgstr "8秒"
+
+msgid "TIMEOUT"
+msgstr "点灯時間"
+
+msgid "Timeout"
+msgstr "表示時間"
+
+msgid "Double Tap"
+msgstr "ダブルタップ"
+
+msgid "Tap"
+msgstr "タップ"
+
+msgctxt "TouchWake"
+msgid "Off"
+msgstr "オフ"
+
+msgid "WAKE ON TOUCH"
+msgstr "タッチで点灯"
+
+msgid "Wake on touch"
+msgstr "タッチで点灯"
+
+msgctxt "DynBacklight"
+msgid "Off"
+msgstr "オフ"
+
+msgid "Bright"
+msgstr "明るめ"
+
+msgid "Standard"
+msgstr "標準"
+
+msgid "Dim"
+msgstr "暗め"
+
+msgid "DYNAMIC BACKLIGHT"
+msgstr "自動調光"
+
+msgid "Dynamic Backlight"
+msgstr "自動調光"
+
+msgid "Max Brightness"
+msgstr "最大輝度"
+
+msgid "Battery Saver"
+msgstr "省電力"
+
+msgid "Advanced"
+msgstr "詳細設定"
+
+msgid "BACKLIGHT"
+msgstr "バックライト"
+
+msgid "Backlight"
+msgstr "バックライト"
+
+msgid "Centered"
+msgstr "中央表示"
+
+msgid "Scaled (Nearest)"
+msgstr "拡大(最近傍)"
+
+msgid "Scaled (Bilinear)"
+msgstr "拡大(補間)"
+
+msgid "Legacy App Display"
+msgstr "旧アプリ表示"
+
+msgid "On - %d%%"
+msgstr "オン - %d%%"
+
+msgctxt "DeviceState"
+msgid "On"
+msgstr "オン"
+
+msgctxt "DeviceState"
+msgid "Off"
+msgstr "オフ"
+
+msgid "Wake on motion"
+msgstr "手首を返して点灯"
+
+msgid "Ambient Sensor"
+msgstr "照度センサー"
+
+msgid "On (%d)"
+msgstr "オン (%d)"
+
+msgid "Max Intensity"
+msgstr "最大輝度"
+
+msgid "Backlight Settings"
+msgstr "バックライト設定"
+
+msgid "Touch"
+msgstr "タッチ操作"
+
+msgid "Touch Navigation"
+msgstr "タッチナビ"
+
+msgid "Legacy Apps"
+msgstr "旧アプリ表示"
+
+msgid "Display"
+msgstr "画面"
+
+msgid "Perform factory reset?"
+msgstr "工場出荷状態にリセットしますか?"
+
+msgid "Kilometers"
+msgstr "キロメートル"
+
+msgid "Miles"
+msgstr "マイル"
+
+msgid "Playful"
+msgstr "カジュアル"
+
+msgid "5 Minutes"
+msgstr "5分"
+
+msgid "10 Minutes"
+msgstr "10分"
+
+msgid "30 Minutes"
+msgstr "30分"
+
+msgid "1 Hour"
+msgstr "1時間"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Insights Style"
+msgstr "通知スタイル"
+
+msgid "HR Monitoring"
+msgstr "心拍測定"
+
+msgid "SpO2 Monitoring"
+msgstr "SpO2測定"
+
+msgid "Health Tracking"
+msgstr "ヘルス記録"
+
+msgid "Distance Unit"
+msgstr "距離の単位"
+
+msgid "HR During Activity"
+msgstr "運動中の心拍"
+
+msgid "SpO2"
+msgstr "SpO2"
+
+msgid "Allow All Notifications"
+msgstr "すべて許可"
+
+msgid "Allow Phone Calls Only"
+msgstr "着信のみ許可"
+
+msgid "Mute All Notifications"
+msgstr "すべてミュート"
+
+msgid "Filter"
+msgstr "フィルター"
+
+msgid "Same as System"
+msgstr "システムと同じ"
+
+msgid "15 Seconds"
+msgstr "15秒"
+
+msgid "30 Seconds"
+msgstr "30秒"
+
+msgid "1 Minute"
+msgstr "1分"
+
+msgid "3 Minutes"
+msgstr "3分"
+
+msgid "Classic"
+msgstr "クラシック"
+
+msgid "Flat Black"
+msgstr "フラット黒"
+
+msgid "Banner Style"
+msgstr "バナースタイル"
+
+msgid "Beginning"
+msgstr "開始時"
+
+msgid "Vibe Timing"
+msgstr "振動タイミング"
+
+msgctxt "StatusBar"
+msgid "Default"
+msgstr "標準"
+
+msgid "Bold"
+msgstr "太字"
+
+msgid "Big & Bold"
+msgstr "大・太字"
+
+msgid "Bigger & Bolder"
+msgstr "特大・太字"
+
+msgid "Huge"
+msgstr "極大"
+
+msgid "Clock Style"
+msgstr "時計スタイル"
+
+msgid "Never"
+msgstr "まとめない"
+
+msgid "1 Day"
+msgstr "1日以内"
+
+msgid "1 Week"
+msgstr "1週間以内"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Group by Sender"
+msgstr "送信元でまとめる"
+
+msgid "Status Bar"
+msgstr "ステータスバー"
+
+msgid "Tap Up"
+msgstr "上ボタン短押し"
+
+msgid "Tap Down"
+msgstr "下ボタン短押し"
+
+msgid "Hold Up"
+msgstr "上ボタン長押し"
+
+msgid "Hold Center"
+msgstr "中央ボタン長押し"
+
+msgid "Hold Down"
+msgstr "下ボタン長押し"
+
+msgid "Hold Back"
+msgstr "戻るボタン長押し"
+
+msgid "Actions"
+msgstr "アクション"
+
+msgid "Apps"
+msgstr "アプリ"
+
+msgid "Unassigned"
+msgstr "未割り当て"
+
+msgid "Quick Launch"
+msgstr "クイック起動"
+
+msgid "Open favorite apps quickly with a long button press from your watchface."
+msgstr "ウォッチフェイス画面からボタン長押しでお気に入りアプリをすぐ起動できます。"
+
+msgid "Quiet All Notifications"
+msgstr "すべて消音"
+
+msgid "Allow Phone Calls"
+msgstr "着信のみ許可"
+
+msgid "Change Schedule"
+msgstr "時間を変更"
+
+msgid "On - Auto Dismiss"
+msgstr "オン(自動消去)"
+
+msgid "On - Persistent"
+msgstr "オン(常時表示)"
+
+msgid "Motion"
+msgstr "モーション"
+
+msgid "Manual"
+msgstr "手動"
+
+msgid "Calendar Aware"
+msgstr "予定に連動"
+
+msgid "Interruptions"
+msgstr "例外通知"
+
+msgid "Mute Speaker"
+msgstr "スピーカー消音"
+
+msgid "Quiet Time"
+msgstr "サイレント"
+
+msgid "You're all set"
+msgstr "設定完了"
+
+msgid "Forget"
+msgstr "登録解除"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Volume"
+msgstr "音量"
+
+msgid "Information"
+msgstr "本体情報"
+
+msgid "Certification"
+msgstr "認証情報"
+
+msgid "Stand-By Mode"
+msgstr "スタンバイ"
+
+msgid "Debugging"
+msgstr "デバッグ"
+
+msgid "Shut Down"
+msgstr "電源オフ"
+
+msgid "Factory Reset"
+msgstr "初期化"
+
+msgid "BT Address"
+msgstr "BTアドレス"
+
+msgid "Firmware"
+msgstr "ファームウェア"
+
+msgid "Recovery"
+msgstr "リカバリ"
+
+msgid "Bootloader"
+msgstr "ブートローダ"
+
+msgid "Hardware"
+msgstr "ハードウェア"
+
+msgid "Serial"
+msgstr "シリアル番号"
+
+msgid "Uptime"
+msgstr "稼働時間"
+
+msgid "Legal"
+msgstr "法的情報"
+
+msgid "Core dump and reboot?"
+msgstr "コアダンプして再起動しますか?"
+
+msgid "Very Low"
+msgstr "最低"
+
+msgid "Medium-Low"
+msgstr "やや低"
+
+msgid "Medium-High"
+msgstr "やや高"
+
+msgid "Very High"
+msgstr "最高"
+
+msgid "Motion Sensitivity"
+msgstr "モーション感度"
+
+msgid "Kraepelin"
+msgstr "Kraepelin"
+
+msgid "van Hees"
+msgstr "van Hees"
+
+msgid "Sleep Algorithm"
+msgstr "睡眠アルゴリズム"
+
+msgid "CoreDump now"
+msgstr "今すぐCoreDump"
+
+msgid "CoreDump shortcut"
+msgstr "CoreDump操作"
+
+msgid "ALS Threshold"
+msgstr "照度しきい値"
+
+msgid "Shake Log Info"
+msgstr "シェイクログ"
+
+msgid "Vibe Log Info"
+msgstr "バイブログ"
+
+msgid "Compact Settings DBs"
+msgstr "設定DB最適化"
+
+msgid "SpO2 Test"
+msgstr "SpO2テスト"
+
+msgid "10 back-button presses"
+msgstr "戻るボタン10回押し"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "PebbleOS developers only!"
+msgstr "PebbleOS開発者向けです!"
+
+msgid "See details..."
+msgstr "詳細を見る..."
+
+msgid "Company"
+msgstr "メーカー"
+
+msgid "Product Model"
+msgstr "モデル"
+
+msgid "Product Type"
+msgstr "製品種別"
+
+msgid "Trademark"
+msgstr "商標"
+
+msgid "Place of Origin"
+msgstr "原産国"
+
+msgid "DC Input"
+msgstr "DC入力"
+
+msgid "Rated Voltage"
+msgstr "定格電圧"
+
+msgid "Milliampere-hour"
+msgstr "バッテリー容量"
+
+msgid "Watt-hour"
+msgstr "電力量"
+
+msgid "Canada IC"
+msgstr "Canada IC"
+
+msgid "Canada ISED"
+msgstr "Canada ISED"
+
+msgid "South Korea KCC"
+msgstr "South Korea KCC"
+
+msgid "Do you want to shut down?"
+msgstr "電源を切りますか?"
+
+msgid "System"
+msgstr "システム"
+
+msgid "Accent Color"
+msgstr "アクセント色"
+
+msgid "Schedule Time"
+msgstr "切替時刻"
+
+msgid "Themes"
+msgstr "テーマ"
+
+msgid "Timezone"
+msgstr "タイムゾーン"
+
+msgid "Set Time"
+msgstr "時刻設定"
+
+msgid "Set Date"
+msgstr "日付設定"
+
+msgid "Time Source"
+msgstr "時刻の取得元"
+
+msgid "Automatic"
+msgstr "自動"
+
+msgid "Time Format"
+msgstr "時刻表記"
+
+msgid "24h"
+msgstr "24時間"
+
+msgid "12h"
+msgstr "12時間"
+
+msgid "Timezone Source"
+msgstr "タイムゾーン取得"
+
+msgid "Date & Time"
+msgstr "日付と時刻"
+
+msgid "Start Time"
+msgstr "開始時刻"
+
+msgid "5 Min Before"
+msgstr "5分前"
+
+msgid "10 Min Before"
+msgstr "10分前"
+
+msgid "15 Min Before"
+msgstr "15分前"
+
+msgid "30 Min Before"
+msgstr "30分前"
+
+msgid "Overlay"
+msgstr "重ねて表示"
+
+msgid "Shift up"
+msgstr "上にずらす"
+
+msgid "Squish up"
+msgstr "縮小して表示"
+
+msgid "Timing"
+msgstr "表示タイミング"
+
+msgid "Unsupported Faces"
+msgstr "非対応フェイス"
+
+msgid "Quick View"
+msgstr "クイックビュー"
+
+msgid "Appears on your watchface when an event is about to start."
+msgstr "予定の開始直前にウォッチフェイス上に表示します。"
+
+msgid "Timeline"
+msgstr "タイムライン"
+
+msgid "Incoming Calls"
+msgstr "着信"
+
+msgid "Hourly Notice"
+msgstr "時報"
+
+msgid "On Disconnect"
+msgstr "切断時"
+
+msgid "Sounds & Haptics"
+msgstr "サウンドと振動"
+
+msgid "Vibrations"
+msgstr "バイブ"
+
+msgid "No events"
+msgstr "予定なし"
+
+msgid "Timeline Future"
+msgstr "未来の予定"
+
+msgid "Timeline Past"
+msgstr "過去の予定"
+
+msgid "Turn On Airplane Mode?"
+msgstr "機内モードをオンにしますか?"
+
+msgid "Turn Off Airplane Mode?"
+msgstr "機内モードをオフにしますか?"
+
+msgid "Airplane Mode\nOn"
+msgstr "機内モード\nオン"
+
+msgid "Airplane Mode\nOff"
+msgstr "機内モード\nオフ"
+
+msgid "Toggle Airplane Mode"
+msgstr "機内モード切替"
+
+msgid "Turn On Backlight?"
+msgstr "バックライトをオンにしますか?"
+
+msgid "Turn Off Backlight?"
+msgstr "バックライトをオフにしますか?"
+
+msgid "Backlight On"
+msgstr "バックライト オン"
+
+msgid "Backlight Off"
+msgstr "バックライト オフ"
+
+msgid "Toggle Backlight"
+msgstr "バックライト切替"
+
+msgid "Turn On Motion Backlight?"
+msgstr "手首点灯をオンにしますか?"
+
+msgid "Turn Off Motion Backlight?"
+msgstr "手首点灯をオフにしますか?"
+
+msgid "Motion\nBacklight On"
+msgstr "手首点灯\nオン"
+
+msgid "Motion\nBacklight Off"
+msgstr "手首点灯\nオフ"
+
+msgid "Toggle Motion Backlight"
+msgstr "手首点灯切替"
+
+msgid "Toggle Quiet Time"
+msgstr "サイレント切替"
+
+msgid "Turn On Touch?"
+msgstr "タッチ操作をオンにしますか?"
+
+msgid "Turn Off Touch?"
+msgstr "タッチ操作をオフにしますか?"
+
+msgid "Touch On"
+msgstr "タッチ オン"
+
+msgid "Touch Off"
+msgstr "タッチ オフ"
+
+msgid "Toggle Touch"
+msgstr "タッチ操作切替"
+
+msgid "Active"
+msgstr "使用中"
+
+msgid "Watchfaces"
+msgstr "ウォッチフェイス"
+
+msgid "Sunset at --:--"
+msgstr "日没 --:--"
+
+msgid "Sunset at %s"
+msgstr "日没 %s"
+
+msgid "Golden hour: --:--"
+msgstr "日没前: --:--"
+
+msgid "Golden hour: %s"
+msgstr "日没前: %s"
+
+msgid "Feels like --"
+msgstr "体感 --"
+
+msgid "Feels like %d°"
+msgstr "体感 %d°"
+
+msgid "Last updated --:--"
+msgstr "最終更新 --:--"
+
+msgid "Last updated %s"
+msgstr "最終更新 %s"
+
+msgctxt "SunsetCard"
+msgid "Sunset"
+msgstr "日没"
+
+msgid "Golden hour"
+msgstr "ゴールデンアワー"
+
+msgid "Golden hr"
+msgstr "日没前"
+
+msgid "SAVED LOCATIONS"
+msgstr "登録した場所"
+
+msgid "CITY SELECT"
+msgstr "都市を選択"
+
+msgid "WEATHER REPORT"
+msgstr "天気予報"
+
+msgid "PRECIPITATION"
+msgstr "降水確率"
+
+msgid "%a, %b %d"
+msgstr "%b%d日(%a)"
+
+msgid "Saved Location"
+msgstr "登録地点"
+
+msgid "Current Location"
+msgstr "現在地"
+
+msgid "Location"
+msgstr "場所"
+
+msgid "No Locations"
+msgstr "地点未登録"
+
+msgid "Add them in the app"
+msgstr "アプリから追加"
+
+msgid "Sunny"
+msgstr "晴れ"
+
+msgid "Partly Cloudy"
+msgstr "晴れ時々曇り"
+
+msgid "Cloudy"
+msgstr "曇り"
+
+msgid "Light Rain"
+msgstr "小雨"
+
+msgid "Rain"
+msgstr "雨"
+
+msgid "Light Snow"
+msgstr "小雪"
+
+msgid "Snow"
+msgstr "雪"
+
+msgid "Rain & Snow"
+msgstr "雨または雪"
+
+msgid "Clear"
+msgstr "快晴"
+
+msgid "Tomorrow"
+msgstr "明日"
+
+msgid "No location information available. To see weather, add locations in your Pebble mobile app."
+msgstr "位置情報がありません。天気を見るにはスマホのPebbleアプリで地点を追加してください。"
+
+msgid "Weather"
+msgstr "天気"
+
+msgid "Snow likely."
+msgstr "雪の予報。"
+
+msgid "Sleet likely."
+msgstr "みぞれの予報。"
+
+msgid "Rain likely."
+msgstr "雨の予報。"
+
+msgid "Chance of snow."
+msgstr "雪の可能性。"
+
+msgid "Chance of sleet."
+msgstr "みぞれの可能性。"
+
+msgid "Chance of rain."
+msgstr "雨の可能性。"
+
+msgid "Hail."
+msgstr "ひょう。"
+
+msgid "Chance of storms."
+msgstr "雷雨の可能性。"
+
+msgid "Heavy snow."
+msgstr "大雪。"
+
+msgid "Heavy rain."
+msgstr "大雨。"
+
+msgid "Wintry mix."
+msgstr "雨や雪。"
+
+msgid "Flood risk."
+msgstr "浸水の恐れ。"
+
+msgid "Strong winds."
+msgstr "強風。"
+
+msgid "Below freezing."
+msgstr "氷点下。"
+
+msgid "Hard frost."
+msgstr "強い霜。"
+
+msgid "Feels freezing."
+msgstr "氷点下の体感。"
+
+msgid "Feels below freezing."
+msgstr "氷点下未満の体感。"
+
+msgid "Heatwave."
+msgstr "猛暑。"
+
+msgid "Very high UV."
+msgstr "紫外線が非常に強い。"
+
+msgid "High UV."
+msgstr "紫外線が強い。"
+
+msgid "Poor visibility."
+msgstr "視界不良。"
+
+msgid "High humidity."
+msgstr "高湿度。"
+
+msgid "Windy."
+msgstr "風が強い。"
+
+msgid "Clear skies."
+msgstr "晴天。"
+
+msgid "Light winds."
+msgstr "弱い風。"
+
+msgid "Calm breeze."
+msgstr "穏やかな風。"
+
+msgid "Fair conditions."
+msgstr "穏やかな天気。"
+
+msgid "Mild conditions."
+msgstr "過ごしやすい天気。"
+
+msgid "All clear."
+msgstr "良好。"
+
+msgid "N"
+msgstr "北"
+
+msgid "NE"
+msgstr "北東"
+
+msgid "E"
+msgstr "東"
+
+msgid "SE"
+msgstr "南東"
+
+msgid "S"
+msgstr "南"
+
+msgid "SW"
+msgstr "南西"
+
+msgid "W"
+msgstr "西"
+
+msgid "NW"
+msgstr "北西"
+
+msgid "mph"
+msgstr "mph"
+
+msgid "m/s"
+msgstr "m/s"
+
+msgid "kt"
+msgstr "kt"
+
+msgid "km/h"
+msgstr "km/h"
+
+msgid "%s %d%s."
+msgstr "%s %d%s。"
+
+msgid "Winds %s %d%s."
+msgstr "%sの風 %d%s。"
+
+msgid "%d%s."
+msgstr "%d%s。"
+
+msgid "Winds %d%s."
+msgstr "風速 %d%s。"
+
+msgid "Precip. %d%%"
+msgstr "降水 %d%%"
+
+msgid "Precipitation %d%%"
+msgstr "降水確率 %d%%"
+
+msgid "Precipitation %d%%."
+msgstr "降水確率 %d%%。"
+
+msgid "UV --"
+msgstr "UV --"
+
+msgid "UV %d"
+msgstr "UV %d"
+
+msgid "TODAY"
+msgstr "今日"
+
+msgid "TOMORROW"
+msgstr "明日"
+
+msgid "UV INDEX"
+msgstr "UV指数"
+
+msgid "FAT BURN"
+msgstr "脂肪燃焼"
+
+msgid "ENDURANCE"
+msgstr "有酸素"
+
+msgid "PERFORMANCE"
+msgstr "高強度"
+
+msgid "HEART RATE"
+msgstr "心拍数"
+
+msgid "DURATION"
+msgstr "時間"
+
+msgid "AVG PACE"
+msgstr "平均ペース"
+
+msgid "AVG PACE (/MI)"
+msgstr "平均ペース(/mi)"
+
+msgid "AVG PACE (/KM)"
+msgstr "平均ペース(/km)"
+
+msgid "PACE"
+msgstr "ペース"
+
+msgid "PACE (/MI)"
+msgstr "ペース(/mi)"
+
+msgid "PACE (/KM)"
+msgstr "ペース(/km)"
+
+msgid "SPEED"
+msgstr "速度"
+
+msgid "SPEED (MPH)"
+msgstr "速度(mph)"
+
+msgid "SPEED (KM/H)"
+msgstr "速度(km/h)"
+
+msgid "DISTANCE (MI)"
+msgstr "距離(mi)"
+
+msgid "DISTANCE (KM)"
+msgstr "距離(km)"
+
+msgid "STEPS"
+msgstr "歩数"
+
+msgid "MI"
+msgstr "mi"
+
+msgid "KM"
+msgstr "km"
+
+msgid "MPH"
+msgstr "mph"
+
+msgid "KM/H"
+msgstr "km/h"
+
+msgid "COMPLETE"
+msgstr "完了"
+
+msgid "END WORKOUT?"
+msgstr "運動を終了?"
+
+msgid "PAUSED"
+msgstr "一時停止"
+
+msgid "AVG"
+msgstr "平均"
+
+msgid "Z%d"
+msgstr "Z%d"
+
+msgid "TOTAL TIME"
+msgstr "合計時間"
+
+msgid "TIMER"
+msgstr "タイマー"
+
+msgid "DIST MI"
+msgstr "距離 mi"
+
+msgid "DIST KM"
+msgstr "距離 km"
+
+msgid "PACE /MI"
+msgstr "ペース/mi"
+
+msgid "PACE /KM"
+msgstr "ペース/km"
+
+msgid "KCAL"
+msgstr "kcal"
+
+msgid "CADENCE"
+msgstr "ピッチ"
+
+msgid "SPEED MPH"
+msgstr "速度 mph"
+
+msgid "SPEED KM/H"
+msgstr "速度 km/h"
+
+msgid "AVG BPM"
+msgstr "平均BPM"
+
+msgid "TIME IN ZONE"
+msgstr "ゾーン時間"
+
+msgid "LAST MINUTE"
+msgstr "直近1分"
+
+msgid "WAITING FOR HR"
+msgstr "心拍計測待ち"
+
+msgid "ZONE %d"
+msgstr "ゾーン %d"
+
+msgid "MEASURING"
+msgstr "計測中"
+
+msgid "WORKOUT"
+msgstr "ワークアウト"
+
+msgid "GO!"
+msgstr "スタート!"
+
+msgid "Sports"
+msgstr "スポーツ"
+
+msgid "Still sweating? Your workout is active and will be ended soon. Open the workout to keep it going."
+msgstr "運動を継続中ですか? まもなく終了します。続けるにはワークアウトを開いてください。"
+
+msgid "Dismiss"
+msgstr "閉じる"
+
+msgid "End Workout"
+msgstr "運動を終了"
+
+msgid "Open Workout"
+msgstr "運動を開く"
+
+msgid "Workout"
+msgstr "ワークアウト"
+
+msgid "Walk"
+msgstr "ウォーキング"
+
+msgid "Run"
+msgstr "ランニング"
+
+msgid "Workout\nDetected"
+msgstr "ワークアウト\n検出"
+
+msgid "Walk\nDetected"
+msgstr "ウォーキング\n検出"
+
+msgid "Run\nDetected"
+msgstr "ランニング\n検出"
+
+msgid "Workout\nEnded"
+msgstr "ワークアウト\n終了"
+
+msgid "Workout requires the time to be synced. Please connect your phone."
+msgstr "ワークアウトには時刻同期が必要です。スマホに接続してください。"
+
+msgid "Enable Pebble Health in the mobile app to track workouts"
+msgstr "スマホアプリでPebble Healthを有効にすると運動を記録できます"
+
+msgid "To pause a workout, double-press the pause button. This stops accidental pauses."
+msgstr "誤操作防止のため、一時停止ボタンを2回押すと運動を一時停止できます。"
+
+msgid "Wear your watch snug and 2 fingers' width above your wrist bone for best results."
+msgstr "正確に計測するため、手首の骨から指2本分ほど上にぴったり着けてください。"
+
+msgid "%d BPM"
+msgstr "%d BPM"
+
+msgid "%d,%03d"
+msgstr "%d,%03d"
+
+msgid "%d"
+msgstr "%d"
+
+msgid "%B %e"
+msgstr "%B%e日"
+
+msgctxt "NotifVibe"
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Standard - Low"
+msgstr "標準 - 弱"
+
+msgid "Standard - High"
+msgstr "標準 - 強"
+
+msgid "Pulse"
+msgstr "パルス"
+
+msgid "Nudge Nudge"
+msgstr "ノック"
+
+msgid "Jackhammer"
+msgstr "連打"
+
+msgid "Gentle"
+msgstr "やさしい"
+
+msgid "Double Pulse Medium"
+msgstr "2連パルス(中)"
+
+msgid "Pebble Morse"
+msgstr "モールス"
+
+msgid "Heartbeat"
+msgstr "心拍"
+
+msgid "Wave"
+msgstr "ウェーブ"
+
+msgid "Snooze for %d minutes"
+msgstr "%d分スヌーズ"
+
+msgid "Alarm dismissed"
+msgstr "アラーム解除"
+
+msgid "Pair?"
+msgstr "ペアリングしますか?"
+
+msgid "%s%.*s is not responding.\n\nOpen app?"
+msgstr "%s%.*sが応答しません。\n\nアプリを開きますか?"
+
+msgid "A bug report has been captured. Please finish uploading the bug report using the Pebble phone app."
+msgstr "バグ報告を取得しました。スマホのPebbleアプリから送信を完了してください。"
+
+msgid "This feature requires Pebble Health to work. Enable Health in the Pebble mobile app to continue."
+msgstr "この機能にはPebble Healthが必要です。スマホのPebbleアプリで有効にしてください。"
+
+msgid "Listening..."
+msgstr "聞き取り中..."
+
+msgid "Snoozed"
+msgstr "スヌーズ中"
+
+msgid "Muted"
+msgstr "ミュート済み"
+
+msgid "Snooze"
+msgstr "スヌーズ"
+
+msgid "Mute %s"
+msgstr "%sをミュート"
+
+msgid "Mute 1 Hour"
+msgstr "1時間ミュート"
+
+msgid "Mute Today"
+msgstr "今日ミュート"
+
+msgid "Mute Always"
+msgstr "常にミュート"
+
+msgid "Mute Weekends"
+msgstr "週末ミュート"
+
+msgid "Mute Weekdays"
+msgstr "平日ミュート"
+
+msgid "Dismiss All"
+msgstr "すべて閉じる"
+
+msgid "End Quiet Time"
+msgstr "サイレント終了"
+
+msgid "Start Quiet Time"
+msgstr "サイレント開始"
+
+msgid "Call Accepted"
+msgstr "通話中"
+
+msgid "Disconnected"
+msgstr "切断済み"
+
+msgid "Call Ended"
+msgstr "通話終了"
+
+msgid "Call Declined"
+msgstr "着信拒否"
+
+msgid "Run %s instead of %s as the background app?"
+msgstr "%sを%sの代わりにバックグラウンドで実行しますか?"
+
+msgid "While your Pebble was off wakeup events occurred for:\n"
+msgstr "電源オフ中に以下の起動イベントがありました:\n"
+
+msgid "%.*s is not responding"
+msgstr "%.*sが応答しません"
+
+msgid "This app requires a newer version of the Pebble firmware."
+msgstr "このアプリには新しいPebbleファームウェアが必要です。"
+
+msgid "This app needs hardware this watch does not have."
+msgstr "このアプリはこの端末にないハードウェアが必要です。"
+
+msgid "This app uses RockyJS which is no longer supported."
+msgstr "このアプリはサポート終了したRockyJSを使用しています。"
+
+msgid "How are you feeling? Have you noticed extra focus, better mood or extra energy? You have been sleeping great this week! Keep it up!"
+msgstr "調子はいかがですか? 今週はとてもよく眠れています。この調子で続けましょう!"
+
+msgid "I feel fabulous!"
+msgstr "絶好調!"
+
+msgid "About average"
+msgstr "普通"
+
+msgid "I'm still tired"
+msgstr "まだ疲れている"
+
+msgid "Awesome!"
+msgstr "素晴らしい!"
+
+msgid "Keep it up!"
+msgstr "その調子!"
+
+msgid "We'll get there!"
+msgstr "焦らずいこう!"
+
+msgid "Congratulations - you're having a super active day! Activity makes you more focused and creative. How do you feel?"
+msgstr "今日はとても活動的ですね! 運動は集中力を高めます。今の気分はどうですか?"
+
+msgid "I feel great!"
+msgstr "気分最高!"
+
+msgid "About the same"
+msgstr "いつも通り"
+
+msgid "Not feeling it"
+msgstr "いまひとつ"
+
+msgid "Activity Summary"
+msgstr "活動サマリー"
+
+msgid "Do you feel more energetic, sharper or optimistic? Being active helps!"
+msgstr "元気や集中力が出てきましたか? 体を動かすといい効果があります!"
+
+msgid "GREAT DAY TODAY"
+msgstr "今日は絶好調"
+
+msgid "You're being consistent and that's important, keep at it!"
+msgstr "安定したペースです。この調子で続けましょう!"
+
+msgid "CONSISTENT!"
+msgstr "安定ペース!"
+
+msgid "Resting is fine, but try to recover and step it up tomorrow!"
+msgstr "休むことも大切です。明日はまた少し歩いてみましょう!"
+
+msgid "NOT VERY ACTIVE"
+msgstr "活動少なめ"
+
+msgid "Sleep Summary"
+msgstr "睡眠サマリー"
+
+msgid "You had a good night! Feel the energy 😃"
+msgstr "ぐっすり眠れましたね! 今日も元気に 😃"
+
+msgid "It's great that you're keeping a consistent sleep routine!"
+msgstr "安定した睡眠リズムを保てて素晴らしいです!"
+
+msgid "A good night's sleep goes a long way! Try to get more hours tonight."
+msgstr "良い睡眠は大切です。今夜はもう少し長く休みましょう。"
+
+msgid "Open App"
+msgstr "アプリを開く"
+
+msgid "BELOW AVG"
+msgstr "平均以下"
+
+msgid "Below avg"
+msgstr "平均以下"
+
+msgid "ON AVG"
+msgstr "平均並み"
+
+msgid "On avg"
+msgstr "平均並み"
+
+msgid "ABOVE AVG"
+msgstr "平均以上"
+
+msgid "Above avg"
+msgstr "平均以上"
+
+msgid "%H:%M"
+msgstr "%H:%M"
+
+msgid "%l:%M%p"
+msgstr "%p%l:%M"
+
+msgid "%uH %uM Sleep"
+msgstr "睡眠 %u時間%u分"
+
+msgid "New day, new you! An early night gets you back on track 💪"
+msgstr "新しい一日! 今夜は早めに休んで整えましょう 💪"
+
+msgid "Short night! Try going to bed a little earlier tonight."
+msgstr "睡眠短めでした。今夜は少し早めに休みましょう。"
+
+msgid "So close! A few more zzz's tonight and you're golden 😃"
+msgstr "あと少し! 今夜はもう少し眠ると完璧です 😃"
+
+msgid "Almost there! A little more sleep tonight would help."
+msgstr "あと一歩! 今夜はもう少し長く眠りましょう。"
+
+msgid "Serious zzz's! Great for catching up; keep that routine steady."
+msgstr "たっぷり眠れましたね! このリズムを保ちましょう。"
+
+msgid "A long night! Great for catching up; a steady routine helps most."
+msgstr "長めの睡眠でした。規則正しいリズムを意識しましょう。"
+
+msgid "Nap Time"
+msgstr "昼寝"
+
+msgid "%s of sleep"
+msgstr "睡眠 %s"
+
+msgid "YOU NAPPED"
+msgstr "昼寝しました"
+
+msgid "Of napping"
+msgstr "の昼寝"
+
+msgid "%s - %s"
+msgstr "%s - %s"
+
+msgid "I need more"
+msgstr "もっと寝たい"
+
+msgid "Aren't naps great? You knocked out for %dH %dM!"
+msgstr "いい昼寝でしたね! %d時間%d分眠りました。"
+
+msgid "I didn't nap!?"
+msgstr "昼寝してない!?"
+
+msgid "Open Pin"
+msgstr "ピンを開く"
+
+msgid "Killer job! You've walked %d steps today which is %d%% above your typical. Do it again tomorrow and you'll be on top of the world!"
+msgstr "すごい! 今日は%d歩(平均より%d%%増)歩きました。明日もこの調子!"
+
+msgid "Nice moves! You've walked %d steps today which is %d%% above your typical. Crush it again tomorrow 😀"
+msgstr "ナイス! 今日は%d歩(平均より%d%%増)です。明日も頑張ろう 😀"
+
+msgid "Hey rockstar 🎤 You've walked %d steps today which is %d%% above your typical. Nothing can stop you!"
+msgstr "絶好調ですね 🎤 今日は%d歩(平均より%d%%増)です!"
+
+msgid "We can barely keep up! You walked %d steps today which is %d%% above your typical. You're on 🔥"
+msgstr "すごいペース! 今日は%d歩(平均より%d%%増)です 🔥"
+
+msgid "You walked %d steps today which is %d%% above your typical. You just outstepped YOURSELF. Mic drop."
+msgstr "今日は%d歩(平均より%d%%増)でした。自分を超えましたね!"
+
+msgid "You walked %d steps today; keep it up! Being active is the key to feeling like a million bucks. Try to beat your typical tomorrow."
+msgstr "今日は%d歩でした。いい調子です! 明日も平均超えを目指しましょう。"
+
+msgid "Good job! You walked %d steps today–do it again tomorrow."
+msgstr "お疲れさま! 今日は%d歩でした。明日も続けましょう。"
+
+msgid "Someone's on the move 👊 You walked %d steps today; keep doing what you're doing!"
+msgstr "よく動いていますね 👊 今日は%d歩でした。その調子!"
+
+msgid "You keep moving, we'll keep counting! You've clocked in %d steps today. Keep it rolling, hot stuff."
+msgstr "今日は%d歩を記録しました! このまま続けましょう。"
+
+msgid "You walked %d steps today which is %d%% below your typical. Try to be more active tomorrow–you can do it!"
+msgstr "今日は%d歩(平均より%d%%減)でした。明日はもう少し歩いてみましょう!"
+
+msgid "You walked %d steps which is %d%% below your typical. Being active makes you feel amaaaazing–try to get back on track tomorrow."
+msgstr "今日は%d歩(平均より%d%%減)でした。明日はペースを取り戻しましょう!"
+
+msgid "You walked %d steps today which is %d%% below your typical. Don't worry, tomorrow is just around the corner 😀"
+msgstr "今日は%d歩(平均より%d%%減)でした。大丈夫、また明日があります 😀"
+
+msgid "You walked %d steps which is %d%% below your typical, but don't stress. You'll crush it tomorrow 😉"
+msgstr "今日は%d歩(平均より%d%%減)でした。気にせず明日頑張りましょう 😉"
+
+msgid "You walked %d steps today. Don't fret, you can get back on track in no time 😉"
+msgstr "今日は%d歩でした。気にせずすぐ取り戻せますよ 😉"
+
+msgid "You walked %d steps today. Good news is the sky's the limit!"
+msgstr "今日は%d歩でした。まだまだこれからです!"
+
+msgid "You walked %d steps today. Try to take even more steps tomorrow–show us what you're made of!"
+msgstr "今日は%d歩でした。明日はもう少し歩いてみましょう!"
+
+msgid "Short night? You slept for %dH %dM. Most adults need at least 7 hours, so try heading to bed earlier tonight."
+msgstr "睡眠短めでしたか? 睡眠は%d時間%d分。今夜は早めに休みましょう。"
+
+msgid "You slept for %dH %dM. Sleep fuels everything you do; let's aim for more tonight 😉"
+msgstr "睡眠は%d時間%d分でした。今夜はもう少し長めに休みましょう 😉"
+
+msgid "You slept for %dH %dM. You're close! A little extra tonight goes a long way."
+msgstr "睡眠は%d時間%d分でした。あと少し! 今夜は少し長めに。"
+
+msgid "Good morning! You slept for %dH %dM. Just a bit more sleep would help you feel your best."
+msgstr "おはよう! 睡眠は%d時間%d分でした。もう少し寝るとさらに快調です。"
+
+msgid "You slept for %dH %dM. A long night can help you catch up after short ones; a steady routine is what counts."
+msgstr "睡眠は%d時間%d分でした。しっかり回復して規則正しいリズムを保ちましょう。"
+
+msgid "Well rested? You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "よく休めましたか? 睡眠は%d時間%d分でした。7-9時間を目安に整えましょう。"
+
+msgid "You slept for %dH %dM. That's a long night! Great for recovering, but a regular bedtime and wake time will help you feel your best."
+msgstr "睡眠は%d時間%d分でした。たっぷり休めましたね。就寝・起床リズムも大切です。"
+
+msgid "You slept for %dH %dM, more than most adults need. Catching up now and then is fine; try to keep a steady routine."
+msgstr "睡眠は%d時間%d分でした。休養も大切ですが規則正しいリズムを心がけましょう。"
+
+msgid "New day, new you! You slept for %dH %dM. Tonight's a fresh shot at 7+ hours; go get 'em 💪"
+msgstr "おはよう! 睡眠は%d時間%d分でした。今夜は7時間以上を目指そう 💪"
+
+msgid "Good mornin'! You slept for %dH %dM. Most adults need at least 7 hours; an early night tonight and you'll be unstoppable 👊"
+msgstr "おはよう! 睡眠は%d時間%d分でした。今夜は早く寝て万全にしよう 👊"
+
+msgid "Almost a full tank! You slept for %dH %dM. Bank a little extra shut eye tonight 😴"
+msgstr "あと少しで満タン! 睡眠は%d時間%d分でした。今夜もう少し補おう 😴"
+
+msgid "So close! You slept for %dH %dM. Squeeze in a few more zzz's tonight and you'll be golden 😃"
+msgstr "あと少し! 睡眠は%d時間%d分でした。今夜もう少し寝ると最高です 😃"
+
+msgid "You caught some serious zzz's! You slept for %dH %dM. Great for catching up; keep that routine steady."
+msgstr "ぐっすり眠れましたね! 睡眠は%d時間%d分。リズムも保ちましょう。"
+
+msgid "Mmmm...what a night. You slept for %dH %dM. Extra sleep helps you recover, but most adults do best with 7 to 9 hours."
+msgstr "よく眠れましたね。睡眠は%d時間%d分でした。7-9時間が理想です。"
+
+msgid "Whoa, epic snooze! You slept for %dH %dM. Catching up is cool; a regular bedtime and wake time keep you at your best."
+msgstr "たっぷり熟睡! 睡眠は%d時間%d分でした。規則正しいリズムも維持しよう。"
+
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM, more than most adults need. Catching up is fine; try to keep a steady routine."
+msgstr "たくさん眠りましたね! 睡眠は%d時間%d分。リズムを整えていきましょう。"
+
+msgid "Refreshed? You slept for %dH %dM which is %d%% above your typical. Go tackle your day 😃."
+msgstr "スッキリしましたか? 睡眠%d時間%d分(平均より%d%%増)です 😃"
+
+msgid "You caught some killer zzz’s! You slept for %dH %dM which is %d%% above your typical. Keep it up."
+msgstr "ぐっすり熟睡! 睡眠%d時間%d分(平均より%d%%増)でした。その調子!"
+
+msgid "Rise and shine! You slept for %dH %dM which is %d%% above your typical. Do it again tonight, sleep master."
+msgstr "おはよう! 睡眠%d時間%d分(平均より%d%%増)でした。今夜もぐっすり!"
+
+msgid "Mmmm...what a night. You slept for %dH %dM which is %d%% above your typical. That's gotta feel good!"
+msgstr "よく眠れましたね! 睡眠%d時間%d分(平均より%d%%増)でした。"
+
+msgid "That's a lot of sheep you just counted! You slept for %dH %dM which is %d%% above your typical. Boom shakalaka."
+msgstr "たっぷり熟睡! 睡眠%d時間%d分(平均より%d%%増)でした!"
+
+msgid "Good mornin’. You slept for %dH %dM. Every good day begins with a solid night’s sleep...kinda like that one 😉 Keep it up!"
+msgstr "おはよう! 睡眠%d時間%d分でした。良い一日は良い睡眠から 😉"
+
+msgid "Good morning! You slept for %dH %dM. Consistency is key; keep doing what you're doing 😃."
+msgstr "おはよう! 睡眠%d時間%d分でした。安定したリズムで素晴らしい 😃"
+
+msgid "You're rockin' the shut eye! You slept for %dH %dM. Make it a nightly ritual. You deserve it."
+msgstr "いい睡眠です! %d時間%d分眠りました。毎晩の習慣にしましょう。"
+
+msgid "Feelin' good? You slept for %dH %dM. Nothing can stop you now 👊"
+msgstr "調子はどう? 睡眠は%d時間%d分でした。今日もいける 👊"
+
+msgid "Hey sleepy head. You slept for %dH %dM which is %d%% below your typical. Try to get more tonight!"
+msgstr "眠いですか? 睡眠%d時間%d分(平均より%d%%減)でした。今夜は長めに!"
+
+msgid "Groggy? You slept for %dH %dM which is %d%% below your typical. Sleep is important for everything you do-try getting more shut eye tonight!"
+msgstr "まだ眠い? 睡眠%d時間%d分(平均より%d%%減)でした。今夜は早めに休みましょう。"
+
+msgid "It's a new day! You slept for %dH %dM which is %d%% below your typical. It's not your best, but there's always tonight."
+msgstr "おはよう! 睡眠%d時間%d分(平均より%d%%減)でした。今夜挽回しましょう。"
+
+msgid "Goooood morning! You slept for %dH %dM which is %d%% below your typical. Go crush your day and then get back in bed 😉"
+msgstr "おはよう! 睡眠%d時間%d分(平均より%d%%減)でした。今夜は早めに休もう 😉"
+
+msgid "You slept for %dH %dM which is %d%% below your typical. Sleep is vital for all your great ideas–how 'bout getting more tonight?"
+msgstr "睡眠%d時間%d分(平均より%d%%減)でした。今夜はもう少し長く眠りましょう。"
+
+msgid "You only slept for %dH %dM which is %d%% below your typical. We know you're busy, but try getting more tonight. We believe in you 😉"
+msgstr "睡眠%d時間%d分(平均より%d%%減)でした。忙しくても今夜は少し長めに 😉"
+
+msgid "You slept for %dH %dM which is %d%% below your typical. We know stuff happens; take another crack at it tonight."
+msgstr "睡眠%d時間%d分(平均より%d%%減)でした。そんな日もあります。今夜また整えましょう。"
+
+msgid "%u Steps"
+msgstr "%u歩"
+
+msgid "Didn’t that walk feel good?"
+msgstr "いいウォーキングでしたね!"
+
+msgid "Way to keep it active!"
+msgstr "アクティブですね!"
+
+msgid "You got the moves!"
+msgstr "いい動きです!"
+
+msgid "Gettin' your step on?"
+msgstr "順調に歩いていますね!"
+
+msgid "Feelin' hot? Cause you're on 🔥"
+msgstr "絶好調ですね 🔥"
+
+msgid "Hey lightning bolt, way to go!"
+msgstr "電光石火のペース!"
+
+msgid "You're a machine!"
+msgstr "すごい体力!"
+
+msgid "Hey speedster, we can barely keep up!"
+msgstr "速すぎて追いつけません!"
+
+msgid "Way to show us what you're made of 👊"
+msgstr "ナイスファイト 👊"
+
+msgid "Workin' up a sweat?"
+msgstr "いい汗かいていますか?"
+
+msgid "Well done 💪"
+msgstr "よく頑張りました 💪"
+
+msgid "Endorphin rush?"
+msgstr "ランナーズハイ?"
+
+msgid "Can't stop, won't stop 👊"
+msgstr "止まらない勢い 👊"
+
+msgid "Keepin' that heart healthy! ❤"
+msgstr "心臓も絶好調! ❤"
+
+msgid "%d Min"
+msgstr "%d分"
+
+msgid "Avg Pace"
+msgstr "平均ペース"
+
+msgid "Distance"
+msgstr "距離"
+
+msgid "Steps"
+msgstr "歩数"
+
+msgid "Active Calories"
+msgstr "消費カロリー"
+
+msgid "Avg HR"
+msgstr "平均心拍"
+
+msgid "%dH"
+msgstr "%d時間"
+
+msgid "%dM"
+msgstr "%d分"
+
+msgid "%d:%d"
+msgstr "%d:%d"
+
+msgid "h"
+msgstr "時間"
+
+msgid " "
+msgstr " "
+
+msgid "min"
+msgstr "分"
+
+msgid "%d.%d"
+msgstr "%d.%d"
+
+msgid "Alarm"
+msgstr "アラーム"
+
+msgid "EVERY DAY"
+msgstr "毎日"
+
+msgid "WEEKDAYS"
+msgstr "平日"
+
+msgid "WEEKENDS"
+msgstr "週末"
+
+msgid "ONCE"
+msgstr "1回のみ"
+
+msgid "Once"
+msgstr "1回のみ"
+
+msgid "CUSTOM"
+msgstr "カスタム"
+
+msgid "Sundays"
+msgstr "毎週日曜"
+
+msgid "Mondays"
+msgstr "毎週月曜"
+
+msgid "Tuesdays"
+msgstr "毎週火曜"
+
+msgid "Wednesdays"
+msgstr "毎週水曜"
+
+msgid "Thursdays"
+msgstr "毎週木曜"
+
+msgid "Fridays"
+msgstr "毎週金曜"
+
+msgid "Saturdays"
+msgstr "毎週土曜"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Reveille"
+msgstr "ラッパ"
+
+msgid "Beacon"
+msgstr "ビーコン"
+
+msgid "Bell"
+msgstr "ベル"
+
+msgid "Chime"
+msgstr "チャイム"
+
+msgid "%R"
+msgstr "%R"
+
+msgid "%l:%M"
+msgstr "%l:%M"
+
+msgid "%p"
+msgstr "%p"
+
+msgid "All day"
+msgstr "終日"
+
+msgid "Now"
+msgstr "現在"
+
+msgid " MIN. TO"
+msgstr "分後"
+
+msgid "Yesterday"
+msgstr "昨日"
+
+msgid "%A"
+msgstr "%A"
+
+msgid "%B %d"
+msgstr "%B%d日"
+
+msgid "%l:%M %p"
+msgstr "%p%l:%M"
+
+msgid "Yesterday, %l:%M %p"
+msgstr "昨日 %p%l:%M"
+
+msgid "Yesterday, %R"
+msgstr "昨日 %R"
+
+msgid "%b %e, %l:%M %p"
+msgstr "%b%e日 %p%l:%M"
+
+msgid "%b %e, %R"
+msgstr "%b%e日 %R"
+
+msgid "%a, %l:%M %p"
+msgstr "%a %p%l:%M"
+
+msgid "%a, %R"
+msgstr "%a %R"
+
+msgid "%lu H AGO"
+msgstr "%lu時間前"
+
+msgid "An hour ago"
+msgstr "1時間前"
+
+msgid "%lu hours ago"
+msgstr "%lu時間前"
+
+msgid "%lu MIN AGO"
+msgstr "%lu分前"
+
+msgid "%lu minute ago"
+msgstr "%lu分前"
+
+msgid "%lu minutes ago"
+msgstr "%lu分前"
+
+msgid "NOW"
+msgstr "今"
+
+msgid "IN %lu MIN"
+msgstr "%lu分後"
+
+msgid "In %lu minute"
+msgstr "%lu分後"
+
+msgid "In %lu minutes"
+msgstr "%lu分後"
+
+msgid "IN %lu H"
+msgstr "%lu時間後"
+
+msgid "In %lu hour"
+msgstr "%lu時間後"
+
+msgid "In %lu hours"
+msgstr "%lu時間後"
+
+msgid "%m/%d"
+msgstr "%m/%d"
+
+msgid "%b "
+msgstr "%b"
+
+msgid "%B "
+msgstr "%B"
+
+msgid "%e"
+msgstr "%e日"
+
+msgid "this morning"
+msgstr "今朝"
+
+msgid "this afternoon"
+msgstr "今日の午後"
+
+msgid "this evening"
+msgstr "今夕"
+
+msgid "tonight"
+msgstr "今夜"
+
+msgid "tomorrow morning"
+msgstr "明朝"
+
+msgid "tomorrow afternoon"
+msgstr "明日の午後"
+
+msgid "tomorrow evening"
+msgstr "明日の夕方"
+
+msgid "tomorrow night"
+msgstr "明日の夜"
+
+msgid "the day after tomorrow"
+msgstr "明後日"
+
+msgid "the foreseeable future"
+msgstr "しばらく"
+
+msgid "sent an attachment"
+msgstr "添付を送信しました"
+
+msgid "Call Back"
+msgstr "折り返す"
+
+msgid "iPhone Notifications Blocked"
+msgstr "iPhone通知がブロック中"
+
+msgid "Your iPhone is not sharing notifications with this watch. On your iPhone, open Settings > Bluetooth, tap the (i) next to your Pebble and turn on Share System Notifications."
+msgstr "iPhoneからの通知共有がオフです。iPhoneの「設定 > Bluetooth」でPebble横の(i)を開き「システム通知を共有」をオンにしてください。"
+
+msgid "Calendar Aware enables Quiet Time automatically during calendar events."
+msgstr "予定に連動すると、カレンダーの予定中は自動でサイレントになります。"
+
+msgid "Press and hold the Back button from a notification to turn Quiet Time on or off."
+msgstr "通知画面で戻るボタンを長押しするとサイレントをオン/オフできます。"
+
+msgid "Start Quiet Time?"
+msgstr "サイレントを開始しますか?"
+
+msgid "End Quiet Time?"
+msgstr "サイレントを終了しますか?"
+
+msgid "Quiet Time\nStarted"
+msgstr "サイレント\n開始"
+
+msgid "Quiet Time\nEnded"
+msgstr "サイレント\n終了"
+
+msgid " - "
+msgstr " - "
+
+msgid "All Day"
+msgstr "終日"
+
+msgid "Recurring"
+msgstr "繰り返し"
+
+msgid "STARTS "
+msgstr "開始 "
+
+msgid "Broadcaster"
+msgstr "放送局"
+
+msgid "Can't connect. Relaunch Pebble Time app on phone."
+msgstr "接続できません。スマホのPebbleアプリを再起動してください。"
+
+msgid "Removed"
+msgstr "削除済み"
+
+msgid "Dismissed"
+msgstr "消去済み"
+
+msgid "Deleted"
+msgstr "削除済み"
+
+msgid "Thanks!"
+msgstr "ありがとう!"
+
+msgid "Calendar"
+msgstr "カレンダー"
+
+msgid "Reminders"
+msgstr "リマインダー"
+
+msgid "Intercom"
+msgstr "インターコム"
+
+msgid "Quickly dismiss all notifications by holding the Select button for 2 seconds from any incoming notification."
+msgstr "通知画面で中央ボタンを2秒長押しすると、すべての通知をまとめて消去できます。"
+
+msgid "Ok"
+msgstr "OK"
+
+msgid "Yes"
+msgstr "はい"
+
+msgid "No"
+msgstr "いいえ"
+
+msgid "Call me"
+msgstr "電話して"
+
+msgid "Call you later"
+msgstr "後でかけ直す"
+
+msgid "Reply with Voice"
+msgstr "音声で返信"
+
+msgid "Voice"
+msgstr "音声"
+
+msgid "Canned messages"
+msgstr "定型文"
+
+msgid "Emoji"
+msgstr "絵文字"
+
+msgid "In 15 minutes"
+msgstr "15分後"
+
+msgid "Later today"
+msgstr "今日中に"
+
+msgid "Last updated"
+msgstr "最終更新"
+
+msgid "Sunrise"
+msgstr "日の出"
+
+msgid "Sunset"
+msgstr "日の入り"
+
+msgid "Standard - Medium"
+msgstr "標準 - 中"
+
+msgid "Fully Charged"
+msgstr "充電完了"
+
+msgid "Charging"
+msgstr "充電中"
+
+msgid "Powered 'til %s"
+msgstr "%sまで稼働"
+
+msgid "Sharing Heart Rate ❤"
+msgstr "心拍数を共有中 ❤"
+
+msgid "Scaled"
+msgstr "拡大表示"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "Hide"
+msgstr "非表示"
+
+msgid "Motion Backlight"
+msgstr "手首で点灯"
+
+msgid "Stop Sharing Heart Rate"
+msgstr "心拍共有を停止"
+
+msgid "High performance"
+msgstr "高パフォーマンス"
+
+msgid "Low power"
+msgstr "省電力"
+
+msgid "Power Mode"
+msgstr "電源モード"
+
+msgid "Dyn BL Min Threshold"
+msgstr "自動調光の最小値"
+
+msgid "--° / --°"
+msgstr "--° / --°"
+
+msgid "%i° / --°"
+msgstr "%i° / --°"
+
+msgid "--° / %i°"
+msgstr "--° / %i°"
+
+msgid "%i° / %i°"
+msgstr "%i° / %i°"
+
+msgid "End Workout?"
+msgstr "運動を終了?"
 

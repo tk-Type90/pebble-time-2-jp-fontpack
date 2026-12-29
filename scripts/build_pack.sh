@@ -40,7 +40,7 @@ MPLUS="$ROOT/fonts/MPLUS_FONTS/fonts/MPLUS1/ttf"
 ZEN="$ROOT/fonts/zen-marugothic/fonts/ttf"
 HACHI="$ROOT/fonts/HachiMaruPop/fonts/ttf"
 FONTS=(
-  "bizudpgothic|$BIZ_DIR/BIZUDPGothic-Regular.ttf|$BIZ_DIR/BIZUDPGothic-Bold.ttf|BIZ UDPGothic"
+  "bizudpgothic|$BIZ_DIR/BIZUDPGothic-Regular.ttf|$BIZ_DIR/BIZUDPGothic-Bold.ttf|BIZ UDPGothic JP"
   "mplus|$MPLUS/MPLUS1-Medium.ttf|$MPLUS/MPLUS1-Bold.ttf|M PLUS"
   "zenmarugothic|$ZEN/ZenMaruGothic-Medium.ttf|$ZEN/ZenMaruGothic-Bold.ttf|Zen Maru Gothic"
   "hachimarupop|$HACHI/HachiMaruPop-Regular.ttf|$HACHI/HachiMaruPop-Regular.ttf|Hachi Maru Pop"
